@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.1",
-    "updated_at": "2026-12-03T00:02:48+09:00",
+    "updated_at": "2026-12-03T02:02:44+09:00",
     "status": "ok",
     "source": "OpenWeatherMap One Call API 3.0 50 + KMA Alerts (Hybrid Real Data - 50/50)",
     "providers": {
@@ -23,14 +23,14 @@
       "lat": 37.57,
       "lon": 126.9796,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:02부터 비 소식이 있어요",
+        "title": "오전 2:02부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:02",
+        "rain_start_time": "02:02",
         "current_temp": 9.8,
-        "current_feels_like": 9.4,
+        "current_feels_like": 8.6,
         "max_temp": 11.1,
         "feels_like_max": 10.1,
         "max_uvi": 1.9,
@@ -39,9 +39,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:02부터 비 소식이 있어요",
+            "title": "오전 2:02부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:02"
+            "rain_start_time": "02:02"
           }
         ],
         "is_night": true
@@ -51,7 +51,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -75,14 +75,14 @@
       "lat": 37.4979,
       "lon": 127.0276,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:02부터 비 소식이 있어요",
+        "title": "오전 2:19부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:02",
-        "current_temp": 9.9,
-        "current_feels_like": 9.5,
+        "rain_start_time": "02:19",
+        "current_temp": 8.9,
+        "current_feels_like": 7.5,
         "max_temp": 11.6,
         "feels_like_max": 10.6,
         "max_uvi": 1.9,
@@ -91,9 +91,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:02부터 비 소식이 있어요",
+            "title": "오전 2:19부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:02"
+            "rain_start_time": "02:19"
           }
         ],
         "is_night": true
@@ -103,7 +103,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -127,14 +127,14 @@
       "lat": 37.5145,
       "lon": 127.1066,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:02부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:02",
-        "current_temp": 9.7,
-        "current_feels_like": 9.2,
+        "rain_start_time": "02:00",
+        "current_temp": 8.8,
+        "current_feels_like": 7.4,
         "max_temp": 11.9,
         "feels_like_max": 10.7,
         "max_uvi": 1.9,
@@ -143,9 +143,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:02부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:02"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -155,7 +155,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -179,12 +179,12 @@
       "lat": 37.5509,
       "lon": 126.8495,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:08부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:08",
+        "rain_start_time": "02:00",
         "current_temp": 10.0,
         "current_feels_like": 9.6,
         "max_temp": 11.3,
@@ -195,9 +195,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:08부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:08"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -207,7 +207,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -231,14 +231,14 @@
       "lat": 37.6542,
       "lon": 127.0568,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:02부터 비 소식이 있어요",
+        "title": "오전 2:02부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:02",
-        "current_temp": 9.9,
-        "current_feels_like": 9.6,
+        "rain_start_time": "02:02",
+        "current_temp": 8.9,
+        "current_feels_like": 8.6,
         "max_temp": 11.4,
         "feels_like_max": 10.2,
         "max_uvi": 1.9,
@@ -247,9 +247,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:02부터 비 소식이 있어요",
+            "title": "오전 2:02부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:02"
+            "rain_start_time": "02:02"
           }
         ],
         "is_night": true
@@ -259,7 +259,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -283,14 +283,14 @@
       "lat": 37.2636,
       "lon": 127.0286,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:00부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:00",
+        "rain_start_time": "02:00",
         "current_temp": 8.8,
-        "current_feels_like": 7.7,
+        "current_feels_like": 7.3,
         "max_temp": 11.8,
         "feels_like_max": 11.6,
         "max_uvi": 1.9,
@@ -299,9 +299,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:00부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:00"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -311,7 +311,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -335,14 +335,14 @@
       "lat": 37.3827,
       "lon": 127.1189,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:00부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:00",
-        "current_temp": 9.8,
-        "current_feels_like": 9.4,
+        "rain_start_time": "02:00",
+        "current_temp": 8.8,
+        "current_feels_like": 7.4,
         "max_temp": 11.9,
         "feels_like_max": 11.0,
         "max_uvi": 1.9,
@@ -351,9 +351,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:00부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:00"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -363,7 +363,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -387,25 +387,25 @@
       "lat": 37.6583,
       "lon": 126.832,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:14부터 비 소식이 있어요",
+        "title": "오전 2:02부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:14",
+        "rain_start_time": "02:02",
         "current_temp": 10.0,
         "current_feels_like": 9.6,
         "max_temp": 11.1,
-        "feels_like_max": 10.2,
+        "feels_like_max": 10.0,
         "max_uvi": 1.9,
         "temp_diff": 4.1,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:14부터 비 소식이 있어요",
+            "title": "오전 2:02부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:14"
+            "rain_start_time": "02:02"
           }
         ],
         "is_night": true
@@ -413,9 +413,9 @@
       "forecast": [
         {
           "date": "2026-12-03",
-          "pop": 0.98,
+          "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -439,12 +439,12 @@
       "lat": 37.241,
       "lon": 127.1775,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:00부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:00",
+        "rain_start_time": "02:00",
         "current_temp": 7.2,
         "current_feels_like": 7.2,
         "max_temp": 11.0,
@@ -455,9 +455,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:00부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:00"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -467,7 +467,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -491,25 +491,25 @@
       "lat": 37.5034,
       "lon": 126.766,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:00부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:00",
+        "rain_start_time": "02:00",
         "current_temp": 10,
         "current_feels_like": 9.6,
-        "max_temp": 11.4,
-        "feels_like_max": 11.1,
+        "max_temp": 11.3,
+        "feels_like_max": 11.0,
         "max_uvi": 1.9,
-        "temp_diff": 4.5,
+        "temp_diff": 4.4,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:00부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:00"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -519,7 +519,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -543,14 +543,14 @@
       "lat": 37.636,
       "lon": 127.2165,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:02부터 비 소식이 있어요",
+        "title": "오전 2:02부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:02",
-        "current_temp": 9.6,
-        "current_feels_like": 9.3,
+        "rain_start_time": "02:02",
+        "current_temp": 8.6,
+        "current_feels_like": 8.6,
         "max_temp": 10.2,
         "feels_like_max": 9.3,
         "max_uvi": 1.9,
@@ -559,9 +559,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:02부터 비 소식이 있어요",
+            "title": "오전 2:02부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:02"
+            "rain_start_time": "02:02"
           }
         ],
         "is_night": true
@@ -571,7 +571,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -595,25 +595,25 @@
       "lat": 36.9921,
       "lon": 127.1129,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:00부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:00",
-        "current_temp": 13.9,
-        "current_feels_like": 13.3,
-        "max_temp": 13.9,
-        "feels_like_max": 13.3,
+        "rain_start_time": "02:00",
+        "current_temp": 11.9,
+        "current_feels_like": 11.2,
+        "max_temp": 12.7,
+        "feels_like_max": 12.5,
         "max_uvi": 1.6,
-        "temp_diff": 8.6,
+        "temp_diff": 7.3,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:00부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:00"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -623,7 +623,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -647,25 +647,25 @@
       "lat": 37.7381,
       "lon": 127.0339,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:02부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:02",
+        "rain_start_time": "02:00",
         "current_temp": 9.7,
-        "current_feels_like": 9.7,
+        "current_feels_like": 9.3,
         "max_temp": 10.5,
-        "feels_like_max": 9.7,
+        "feels_like_max": 9.3,
         "max_uvi": 1.9,
         "temp_diff": 4.3,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:02부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:02"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -675,7 +675,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -699,25 +699,25 @@
       "lat": 37.4475,
       "lon": 126.7314,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:00부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:00",
+        "rain_start_time": "02:00",
         "current_temp": 10.0,
         "current_feels_like": 8.8,
         "max_temp": 11.2,
-        "feels_like_max": 11.0,
+        "feels_like_max": 10.9,
         "max_uvi": 1.9,
-        "temp_diff": 4.8,
+        "temp_diff": 4.7,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:00부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:00"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -727,7 +727,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -751,25 +751,25 @@
       "lat": 37.5451,
       "lon": 126.676,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:00부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:00",
+        "rain_start_time": "02:00",
         "current_temp": 9.9,
         "current_feels_like": 9.5,
-        "max_temp": 11.8,
-        "feels_like_max": 11.6,
+        "max_temp": 11.6,
+        "feels_like_max": 11.2,
         "max_uvi": 1.9,
-        "temp_diff": 5.0,
+        "temp_diff": 4.7,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:00부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:00"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -779,7 +779,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -803,12 +803,12 @@
       "lat": 35.1631,
       "lon": 129.0536,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:02부터 비 소식이 있어요",
+        "title": "오전 7:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:02",
+        "rain_start_time": "07:00",
         "current_temp": 13.9,
         "current_feels_like": 13.8,
         "max_temp": 18.1,
@@ -819,9 +819,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:02부터 비 소식이 있어요",
+            "title": "오전 7:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:02"
+            "rain_start_time": "07:00"
           }
         ],
         "is_night": true
@@ -831,7 +831,7 @@
           "date": "2026-12-03",
           "pop": 0.9,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "07:00"
         },
         {
           "date": "2026-12-04",
@@ -855,14 +855,14 @@
       "lat": 35.1631,
       "lon": 129.1636,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:02부터 비 소식이 있어요",
+        "title": "오전 2:02부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:02",
+        "rain_start_time": "02:02",
         "current_temp": 14.0,
-        "current_feels_like": 13.6,
+        "current_feels_like": 13.8,
         "max_temp": 18.8,
         "feels_like_max": 18.4,
         "max_uvi": 2.4,
@@ -871,9 +871,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:02부터 비 소식이 있어요",
+            "title": "오전 2:02부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:02"
+            "rain_start_time": "02:02"
           }
         ],
         "is_night": true
@@ -883,7 +883,7 @@
           "date": "2026-12-03",
           "pop": 0.96,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -907,12 +907,12 @@
       "lat": 35.1526,
       "lon": 128.9911,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:02부터 비 소식이 있어요",
+        "title": "오전 2:02부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:02",
+        "rain_start_time": "02:02",
         "current_temp": 14.0,
         "current_feels_like": 13.9,
         "max_temp": 18.3,
@@ -923,9 +923,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:02부터 비 소식이 있어요",
+            "title": "오전 2:02부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:02"
+            "rain_start_time": "02:02"
           }
         ],
         "is_night": true
@@ -935,7 +935,7 @@
           "date": "2026-12-03",
           "pop": 0.88,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -959,12 +959,12 @@
       "lat": 35.0912,
       "lon": 129.0679,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:02부터 비 소식이 있어요",
+        "title": "오전 2:02부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:02",
+        "rain_start_time": "02:02",
         "current_temp": 13.7,
         "current_feels_like": 13.6,
         "max_temp": 18.4,
@@ -975,9 +975,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:02부터 비 소식이 있어요",
+            "title": "오전 2:02부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:02"
+            "rain_start_time": "02:02"
           }
         ],
         "is_night": true
@@ -987,7 +987,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -1011,18 +1011,18 @@
       "lat": 35.8669,
       "lon": 128.5942,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 8:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "08:00",
-        "current_temp": 11.9,
-        "current_feels_like": 11,
+        "current_temp": 10.9,
+        "current_feels_like": 10.0,
         "max_temp": 17.5,
         "feels_like_max": 17.2,
         "max_uvi": 1.9,
-        "temp_diff": 11.3,
+        "temp_diff": 10.3,
         "alert_event": null,
         "preparations": [
           {
@@ -1033,7 +1033,7 @@
           },
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "title": "낮과 밤의 기온 차가 10°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -1068,18 +1068,18 @@
       "lat": 35.8865,
       "lon": 128.6355,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 8:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "08:00",
-        "current_temp": 12.0,
-        "current_feels_like": 11.1,
+        "current_temp": 11.0,
+        "current_feels_like": 10.1,
         "max_temp": 17.4,
         "feels_like_max": 17.3,
         "max_uvi": 1.9,
-        "temp_diff": 11.4,
+        "temp_diff": 10.3,
         "alert_event": null,
         "preparations": [
           {
@@ -1090,7 +1090,7 @@
           },
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "title": "낮과 밤의 기온 차가 10°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -1125,18 +1125,18 @@
       "lat": 35.8299,
       "lon": 128.5326,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 8:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "08:00",
-        "current_temp": 11.9,
-        "current_feels_like": 11.0,
+        "current_temp": 10.9,
+        "current_feels_like": 10.0,
         "max_temp": 17.3,
         "feels_like_max": 17.0,
         "max_uvi": 1.9,
-        "temp_diff": 11.0,
+        "temp_diff": 10.0,
         "alert_event": null,
         "preparations": [
           {
@@ -1147,7 +1147,7 @@
           },
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "title": "낮과 밤의 기온 차가 10°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -1182,14 +1182,14 @@
       "lat": 36.3554,
       "lon": 127.3838,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 5:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "05:00",
-        "current_temp": 12.2,
-        "current_feels_like": 11.6,
+        "current_temp": 11.8,
+        "current_feels_like": 11.2,
         "max_temp": 13.2,
         "feels_like_max": 13.1,
         "max_uvi": 1.6,
@@ -1234,14 +1234,14 @@
       "lat": 36.3622,
       "lon": 127.3562,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 5:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "05:00",
-        "current_temp": 12.2,
-        "current_feels_like": 11.6,
+        "current_temp": 12,
+        "current_feels_like": 11.4,
         "max_temp": 13.1,
         "feels_like_max": 12.9,
         "max_uvi": 1.6,
@@ -1286,14 +1286,14 @@
       "lat": 35.152,
       "lon": 126.8901,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 5:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "05:00",
-        "current_temp": 10.8,
-        "current_feels_like": 10.4,
+        "current_temp": 11,
+        "current_feels_like": 10.6,
         "max_temp": 15.2,
         "feels_like_max": 14.8,
         "max_uvi": 1.6,
@@ -1338,14 +1338,14 @@
       "lat": 35.1396,
       "lon": 126.7936,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 5:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "05:00",
-        "current_temp": 9.6,
-        "current_feels_like": 9.2,
+        "current_temp": 9.8,
+        "current_feels_like": 9.8,
         "max_temp": 15.2,
         "feels_like_max": 14.8,
         "max_uvi": 1.6,
@@ -1390,14 +1390,14 @@
       "lat": 35.5437,
       "lon": 129.33,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오후 9:00부터 비 소식이 있어요",
+        "title": "오전 2:02부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "21:00",
-        "current_temp": 14.2,
-        "current_feels_like": 13.8,
+        "rain_start_time": "02:02",
+        "current_temp": 13.6,
+        "current_feels_like": 13.4,
         "max_temp": 19.0,
         "feels_like_max": 18.6,
         "max_uvi": 1.8,
@@ -1406,9 +1406,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오후 9:00부터 비 소식이 있어요",
+            "title": "오전 2:02부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "21:00"
+            "rain_start_time": "02:02"
           }
         ],
         "is_night": true
@@ -1418,7 +1418,7 @@
           "date": "2026-12-03",
           "pop": 0.63,
           "has_rain": true,
-          "rain_start_time": "21:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -1442,14 +1442,14 @@
       "lat": 35.5387,
       "lon": 129.1444,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
+        "title": "오전 2:02부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 12.2,
-        "current_feels_like": 11.7,
+        "rain_start_time": "02:02",
+        "current_temp": 12.7,
+        "current_feels_like": 12.4,
         "max_temp": 17.6,
         "feels_like_max": 17.1,
         "max_uvi": 1.8,
@@ -1458,9 +1458,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
+            "title": "오전 2:02부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
+            "rain_start_time": "02:02"
           }
         ],
         "is_night": true
@@ -1494,18 +1494,18 @@
       "lat": 36.48,
       "lon": 127.289,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 5:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "05:00",
-        "current_temp": 12.9,
-        "current_feels_like": 12.4,
+        "current_temp": 12.7,
+        "current_feels_like": 12.2,
         "max_temp": 12.9,
         "feels_like_max": 12.7,
         "max_uvi": 1.6,
-        "temp_diff": 7.3,
+        "temp_diff": 7.2,
         "alert_event": null,
         "preparations": [
           {
@@ -1546,14 +1546,14 @@
       "lat": 37.8813,
       "lon": 127.7298,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:22부터 비 소식이 있어요",
+        "title": "오전 2:03부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:22",
-        "current_temp": 8.4,
-        "current_feels_like": 8.4,
+        "rain_start_time": "02:03",
+        "current_temp": 7.6,
+        "current_feels_like": 7.6,
         "max_temp": 12.6,
         "feels_like_max": 11.4,
         "max_uvi": 1.9,
@@ -1562,9 +1562,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:22부터 비 소식이 있어요",
+            "title": "오전 2:03부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:22"
+            "rain_start_time": "02:03"
           }
         ],
         "is_night": true
@@ -1574,7 +1574,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "09:00"
         },
         {
           "date": "2026-12-04",
@@ -1598,14 +1598,14 @@
       "lat": 37.3422,
       "lon": 127.9202,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:00부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:00",
-        "current_temp": 8.0,
-        "current_feels_like": 7.5,
+        "rain_start_time": "02:00",
+        "current_temp": 7.7,
+        "current_feels_like": 7.7,
         "max_temp": 11.2,
         "feels_like_max": 10.2,
         "max_uvi": 1.6,
@@ -1614,9 +1614,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:00부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:00"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -1626,7 +1626,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -1650,18 +1650,18 @@
       "lat": 37.7519,
       "lon": 128.8761,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 10:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "10:00",
-        "current_temp": 10.7,
-        "current_feels_like": 10.0,
-        "max_temp": 11.4,
-        "feels_like_max": 10.9,
+        "current_temp": 11.5,
+        "current_feels_like": 11.1,
+        "max_temp": 11.5,
+        "feels_like_max": 11.1,
         "max_uvi": 0.6,
-        "temp_diff": 3.4,
+        "temp_diff": 3.5,
         "alert_event": null,
         "preparations": [
           {
@@ -1702,7 +1702,7 @@
       "lat": 36.6424,
       "lon": 127.489,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 4:00부터 비 소식이 있어요",
@@ -1754,14 +1754,14 @@
       "lat": 36.9911,
       "lon": 127.926,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:00부터 비 소식이 있어요",
+        "title": "오전 4:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:00",
-        "current_temp": 10.2,
-        "current_feels_like": 9.5,
+        "rain_start_time": "04:00",
+        "current_temp": 9.6,
+        "current_feels_like": 9.6,
         "max_temp": 12.8,
         "feels_like_max": 11.9,
         "max_uvi": 1.4,
@@ -1770,9 +1770,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:00부터 비 소식이 있어요",
+            "title": "오전 4:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:00"
+            "rain_start_time": "04:00"
           }
         ],
         "is_night": true
@@ -1782,7 +1782,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "04:00"
         },
         {
           "date": "2026-12-04",
@@ -1806,14 +1806,14 @@
       "lat": 36.8151,
       "lon": 127.1139,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 3:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "03:00",
         "current_temp": 11.0,
-        "current_feels_like": 10.3,
+        "current_feels_like": 10.5,
         "max_temp": 12.4,
         "feels_like_max": 12.1,
         "max_uvi": 1.6,
@@ -1858,14 +1858,14 @@
       "lat": 36.7898,
       "lon": 127.0018,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 3:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "03:00",
         "current_temp": 11.9,
-        "current_feels_like": 11.4,
+        "current_feels_like": 11.5,
         "max_temp": 12.9,
         "feels_like_max": 12.8,
         "max_uvi": 1.6,
@@ -1910,25 +1910,25 @@
       "lat": 36.7801,
       "lon": 126.4503,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 1:00부터 비 소식이 있어요",
+        "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "01:00",
-        "current_temp": 12.6,
-        "current_feels_like": 12.0,
-        "max_temp": 12.8,
+        "rain_start_time": "02:00",
+        "current_temp": 12.2,
+        "current_feels_like": 11.8,
+        "max_temp": 12.7,
         "feels_like_max": 12.7,
         "max_uvi": 2.0,
-        "temp_diff": 7.1,
+        "temp_diff": 7.0,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 1:00부터 비 소식이 있어요",
+            "title": "오전 2:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "01:00"
+            "rain_start_time": "02:00"
           }
         ],
         "is_night": true
@@ -1938,7 +1938,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "01:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -1962,14 +1962,14 @@
       "lat": 35.8242,
       "lon": 127.148,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 5:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "05:00",
-        "current_temp": 13.7,
-        "current_feels_like": 13.2,
+        "current_temp": 13.5,
+        "current_feels_like": 13.1,
         "max_temp": 14.6,
         "feels_like_max": 14.5,
         "max_uvi": 1.4,
@@ -2014,7 +2014,7 @@
       "lat": 35.9677,
       "lon": 126.7366,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 4:00부터 비 소식이 있어요",
@@ -2066,13 +2066,13 @@
       "lat": 35.9483,
       "lon": 126.9578,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 4:00부터 비 소식이 있어요",
+        "title": "오전 5:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "04:00",
-        "current_temp": 13.4,
+        "rain_start_time": "05:00",
+        "current_temp": 13.3,
         "current_feels_like": 12.8,
         "max_temp": 14.9,
         "feels_like_max": 14.4,
@@ -2082,9 +2082,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 4:00부터 비 소식이 있어요",
+            "title": "오전 5:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "04:00"
+            "rain_start_time": "05:00"
           }
         ],
         "is_night": true
@@ -2094,7 +2094,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "04:00"
+          "rain_start_time": "05:00"
         },
         {
           "date": "2026-12-04",
@@ -2118,18 +2118,18 @@
       "lat": 34.8118,
       "lon": 126.3922,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 4:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "04:00",
-        "current_temp": 12.8,
-        "current_feels_like": 12.4,
+        "current_temp": 11.8,
+        "current_feels_like": 11.3,
         "max_temp": 16.2,
         "feels_like_max": 16.0,
         "max_uvi": 2.0,
-        "temp_diff": 6.7,
+        "temp_diff": 6.5,
         "alert_event": null,
         "preparations": [
           {
@@ -2170,14 +2170,14 @@
       "lat": 34.7604,
       "lon": 127.6622,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 5:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "05:00",
-        "current_temp": 13.0,
-        "current_feels_like": 12.7,
+        "current_temp": 12.8,
+        "current_feels_like": 12.6,
         "max_temp": 16.3,
         "feels_like_max": 15.9,
         "max_uvi": 2.3,
@@ -2222,14 +2222,14 @@
       "lat": 34.9506,
       "lon": 127.4872,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 5:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "05:00",
-        "current_temp": 12.7,
-        "current_feels_like": 12.4,
+        "current_temp": 12.5,
+        "current_feels_like": 12.2,
         "max_temp": 16.2,
         "feels_like_max": 15.9,
         "max_uvi": 1.3,
@@ -2274,18 +2274,18 @@
       "lat": 36.019,
       "lon": 129.3435,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 9:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "09:00",
-        "current_temp": 12.7,
-        "current_feels_like": 12.1,
+        "current_temp": 11.3,
+        "current_feels_like": 10.8,
         "max_temp": 17.4,
         "feels_like_max": 16.9,
         "max_uvi": 0.8,
-        "temp_diff": 6.8,
+        "temp_diff": 6.5,
         "alert_event": null,
         "preparations": [
           {
@@ -2326,14 +2326,14 @@
       "lat": 36.1195,
       "lon": 128.3445,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 8:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "08:00",
-        "current_temp": 9.8,
-        "current_feels_like": 9.8,
+        "current_temp": 7.8,
+        "current_feels_like": 7.2,
         "max_temp": 16.4,
         "feels_like_max": 15.9,
         "max_uvi": 1.2,
@@ -2378,14 +2378,14 @@
       "lat": 36.5684,
       "lon": 128.7294,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 11:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "11:00",
-        "current_temp": 10.2,
-        "current_feels_like": 9.2,
+        "current_temp": 9.7,
+        "current_feels_like": 9.7,
         "max_temp": 14.5,
         "feels_like_max": 13.8,
         "max_uvi": 0.7,
@@ -2430,14 +2430,14 @@
       "lat": 35.2279,
       "lon": 128.6811,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 12:34부터 비 소식이 있어요",
+        "title": "오전 2:03부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "00:34",
+        "rain_start_time": "02:03",
         "current_temp": 13.8,
-        "current_feels_like": 13.5,
+        "current_feels_like": 13.6,
         "max_temp": 18.6,
         "feels_like_max": 18.1,
         "max_uvi": 2.3,
@@ -2446,9 +2446,9 @@
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 12:34부터 비 소식이 있어요",
+            "title": "오전 2:03부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "00:34"
+            "rain_start_time": "02:03"
           }
         ],
         "is_night": true
@@ -2458,7 +2458,7 @@
           "date": "2026-12-03",
           "pop": 0.44,
           "has_rain": true,
-          "rain_start_time": "01:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-04",
@@ -2482,13 +2482,13 @@
       "lat": 35.1802,
       "lon": 128.1076,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 6:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "06:00",
-        "current_temp": 11.4,
+        "current_temp": 11.3,
         "current_feels_like": 10.8,
         "max_temp": 18.7,
         "feels_like_max": 18.2,
@@ -2539,25 +2539,25 @@
       "lat": 33.4996,
       "lon": 126.5312,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 3:00부터 비 소식이 있어요",
+        "title": "오전 4:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "03:00",
+        "rain_start_time": "04:00",
         "current_temp": 16.7,
         "current_feels_like": 16.2,
         "max_temp": 17.9,
-        "feels_like_max": 17.9,
+        "feels_like_max": 17.6,
         "max_uvi": 2.6,
         "temp_diff": 7.0,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 3:00부터 비 소식이 있어요",
+            "title": "오전 4:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "03:00"
+            "rain_start_time": "04:00"
           }
         ],
         "is_night": true
@@ -2567,7 +2567,7 @@
           "date": "2026-12-03",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "03:00"
+          "rain_start_time": "04:00"
         },
         {
           "date": "2026-12-04",
@@ -2591,14 +2591,14 @@
       "lat": 33.2541,
       "lon": 126.5601,
       "status": "ok",
-      "fetched_at": "2026-12-03T00:02:48+09:00",
+      "fetched_at": "2026-12-03T02:02:44+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 2:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "02:00",
         "current_temp": 16.6,
-        "current_feels_like": 16.5,
+        "current_feels_like": 16.7,
         "max_temp": 19.0,
         "feels_like_max": 18.7,
         "max_uvi": 2.6,
