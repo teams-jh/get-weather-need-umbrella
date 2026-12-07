@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.1",
-    "updated_at": "2026-12-08T02:01:53+09:00",
+    "updated_at": "2026-12-08T04:02:19+09:00",
     "status": "ok",
     "source": "OpenWeatherMap One Call API 3.0 50 + KMA Alerts (Hybrid Real Data - 50/50)",
     "providers": {
@@ -23,25 +23,27 @@
       "lat": 37.57,
       "lon": 126.9796,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "06:00",
-        "current_temp": 6.8,
-        "current_feels_like": 3.5,
-        "max_temp": 10.8,
-        "feels_like_max": 9.9,
-        "max_uvi": 0.7,
-        "temp_diff": 4.0,
+        "rain_start_time": "04:55",
+        "current_temp": 5.8,
+        "current_feels_like": 3.4,
+        "max_temp": 10.1,
+        "feels_like_max": 9.1,
+        "max_uvi": 0.5,
+        "temp_diff": 4.3,
         "alert_event": "풍랑주의보",
         "alert_events": [
-          "풍랑주의보"
+          "풍랑주의보",
+          "강풍주의보"
         ],
         "alert_type": "풍랑",
         "alert_types": [
-          "풍랑"
+          "풍랑",
+          "강풍"
         ],
         "preparations": [
           {
@@ -50,18 +52,20 @@
             "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
             "alert_event": "풍랑주의보",
             "alert_events": [
-              "풍랑주의보"
+              "풍랑주의보",
+              "강풍주의보"
             ],
             "alert_type": "풍랑",
             "alert_types": [
-              "풍랑"
+              "풍랑",
+              "강풍"
             ]
           },
           {
             "type": "UMBRELLA",
-            "title": "오전 6:00부터 비 소식이 있어요",
+            "title": "오전 4:55부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "06:00"
+            "rain_start_time": "04:55"
           }
         ],
         "is_night": true
@@ -71,13 +75,13 @@
           "date": "2026-12-08",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "06:00"
+          "rain_start_time": "05:00"
         },
         {
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "03:00"
+          "rain_start_time": "01:00"
         },
         {
           "date": "2026-12-10",
@@ -95,7 +99,7 @@
       "lat": 37.4979,
       "lon": 127.0276,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
@@ -103,17 +107,19 @@
         "rain_start_time": "07:00",
         "current_temp": 7.9,
         "current_feels_like": 6.7,
-        "max_temp": 11.3,
-        "feels_like_max": 10.4,
-        "max_uvi": 0.2,
-        "temp_diff": 3.3,
+        "max_temp": 10.6,
+        "feels_like_max": 9.6,
+        "max_uvi": 0.1,
+        "temp_diff": 2.6,
         "alert_event": "풍랑주의보",
         "alert_events": [
-          "풍랑주의보"
+          "풍랑주의보",
+          "강풍주의보"
         ],
         "alert_type": "풍랑",
         "alert_types": [
-          "풍랑"
+          "풍랑",
+          "강풍"
         ],
         "preparations": [
           {
@@ -122,11 +128,13 @@
             "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
             "alert_event": "풍랑주의보",
             "alert_events": [
-              "풍랑주의보"
+              "풍랑주의보",
+              "강풍주의보"
             ],
             "alert_type": "풍랑",
             "alert_types": [
-              "풍랑"
+              "풍랑",
+              "강풍"
             ]
           },
           {
@@ -149,7 +157,7 @@
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "03:00"
+          "rain_start_time": "04:00"
         },
         {
           "date": "2026-12-10",
@@ -167,25 +175,27 @@
       "lat": 37.5145,
       "lon": 127.1066,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "07:00",
+        "rain_start_time": "04:49",
         "current_temp": 8.1,
         "current_feels_like": 7.0,
-        "max_temp": 11.5,
-        "feels_like_max": 10.7,
-        "max_uvi": 0.4,
-        "temp_diff": 3.3,
+        "max_temp": 10.7,
+        "feels_like_max": 9.9,
+        "max_uvi": 0.3,
+        "temp_diff": 2.6,
         "alert_event": "풍랑주의보",
         "alert_events": [
-          "풍랑주의보"
+          "풍랑주의보",
+          "강풍주의보"
         ],
         "alert_type": "풍랑",
         "alert_types": [
-          "풍랑"
+          "풍랑",
+          "강풍"
         ],
         "preparations": [
           {
@@ -194,11 +204,241 @@
             "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
             "alert_event": "풍랑주의보",
             "alert_events": [
-              "풍랑주의보"
+              "풍랑주의보",
+              "강풍주의보"
             ],
             "alert_type": "풍랑",
             "alert_types": [
-              "풍랑"
+              "풍랑",
+              "강풍"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:49부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:49"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "05:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "seoul_west": {
+      "id": "seoul_west",
+      "name": "서울_강서",
+      "group": "서울",
+      "display_name": "강서",
+      "lat": 37.5509,
+      "lon": 126.8495,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "07:00",
+        "current_temp": 6.0,
+        "current_feels_like": 3.6,
+        "max_temp": 10.4,
+        "feels_like_max": 9.3,
+        "max_uvi": 0.5,
+        "temp_diff": 4.4,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보",
+          "강풍주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑",
+          "강풍"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보",
+              "강풍주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑",
+              "강풍"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 7:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "07:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "07:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.94,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "seoul_north": {
+      "id": "seoul_north",
+      "name": "서울_노원",
+      "group": "서울",
+      "display_name": "노원",
+      "lat": 37.6542,
+      "lon": 127.0568,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "04:37",
+        "current_temp": 7.9,
+        "current_feels_like": 6.5,
+        "max_temp": 10.3,
+        "feels_like_max": 9.4,
+        "max_uvi": 0.3,
+        "temp_diff": 2.4,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보",
+          "강풍주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑",
+          "강풍"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보",
+              "강풍주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑",
+              "강풍"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:37부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:37"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "05:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "gyeonggi_suwon": {
+      "id": "gyeonggi_suwon",
+      "name": "경기_수원",
+      "group": "경기",
+      "display_name": "수원",
+      "lat": 37.2636,
+      "lon": 127.0286,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "07:00",
+        "current_temp": 8.7,
+        "current_feels_like": 8.2,
+        "max_temp": 9.8,
+        "feels_like_max": 9,
+        "max_uvi": 0.1,
+        "temp_diff": 1.7,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보",
+          "강풍주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑",
+          "강풍"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보",
+              "강풍주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑",
+              "강풍"
             ]
           },
           {
@@ -231,33 +471,35 @@
         }
       ]
     },
-    "seoul_west": {
-      "id": "seoul_west",
-      "name": "서울_강서",
-      "group": "서울",
-      "display_name": "강서",
-      "lat": 37.5509,
-      "lon": 126.8495,
+    "gyeonggi_seongnam": {
+      "id": "gyeonggi_seongnam",
+      "name": "경기_성남",
+      "group": "경기",
+      "display_name": "성남",
+      "lat": 37.3827,
+      "lon": 127.1189,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:44",
-        "current_temp": 7.0,
-        "current_feels_like": 3.8,
-        "max_temp": 11.0,
-        "feels_like_max": 10.1,
-        "max_uvi": 0.7,
-        "temp_diff": 4.0,
+        "rain_start_time": "07:00",
+        "current_temp": 7.8,
+        "current_feels_like": 6.6,
+        "max_temp": 10.3,
+        "feels_like_max": 9.6,
+        "max_uvi": 0.1,
+        "temp_diff": 2.5,
         "alert_event": "풍랑주의보",
         "alert_events": [
-          "풍랑주의보"
+          "풍랑주의보",
+          "강풍주의보"
         ],
         "alert_type": "풍랑",
         "alert_types": [
-          "풍랑"
+          "풍랑",
+          "강풍"
         ],
         "preparations": [
           {
@@ -266,18 +508,324 @@
             "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
             "alert_event": "풍랑주의보",
             "alert_events": [
-              "풍랑주의보"
+              "풍랑주의보",
+              "강풍주의보"
             ],
             "alert_type": "풍랑",
             "alert_types": [
-              "풍랑"
+              "풍랑",
+              "강풍"
             ]
           },
           {
             "type": "UMBRELLA",
-            "title": "오전 2:44부터 비 소식이 있어요",
+            "title": "오전 7:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:44"
+            "rain_start_time": "07:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "07:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "03:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "gyeonggi_goyang": {
+      "id": "gyeonggi_goyang",
+      "name": "경기_고양",
+      "group": "경기",
+      "display_name": "고양",
+      "lat": 37.6583,
+      "lon": 126.832,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "07:00",
+        "current_temp": 6.0,
+        "current_feels_like": 3.6,
+        "max_temp": 10.0,
+        "feels_like_max": 9.2,
+        "max_uvi": 0.5,
+        "temp_diff": 4.0,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보",
+          "강풍주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑",
+          "강풍"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보",
+              "강풍주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑",
+              "강풍"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 7:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "07:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "07:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "01:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.83,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "gyeonggi_yongin": {
+      "id": "gyeonggi_yongin",
+      "name": "경기_용인",
+      "group": "경기",
+      "display_name": "용인",
+      "lat": 37.241,
+      "lon": 127.1775,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "04:20",
+        "current_temp": 8.2,
+        "current_feels_like": 8.2,
+        "max_temp": 9.0,
+        "feels_like_max": 8.2,
+        "max_uvi": 0.1,
+        "temp_diff": 1.9,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보",
+          "강풍주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑",
+          "강풍"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보",
+              "강풍주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑",
+              "강풍"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:20부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:20"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "07:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "03:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "gyeonggi_bucheon": {
+      "id": "gyeonggi_bucheon",
+      "name": "경기_부천",
+      "group": "경기",
+      "display_name": "부천",
+      "lat": 37.5034,
+      "lon": 126.766,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "07:00",
+        "current_temp": 6,
+        "current_feels_like": 3.6,
+        "max_temp": 10.2,
+        "feels_like_max": 9.2,
+        "max_uvi": 0.5,
+        "temp_diff": 4.2,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보",
+          "강풍주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑",
+          "강풍"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보",
+              "강풍주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑",
+              "강풍"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 7:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "07:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "07:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.87,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "gyeonggi_namyangju": {
+      "id": "gyeonggi_namyangju",
+      "name": "경기_남양주",
+      "group": "경기",
+      "display_name": "남양주",
+      "lat": 37.636,
+      "lon": 127.2165,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "04:18",
+        "current_temp": 7.6,
+        "current_feels_like": 6.7,
+        "max_temp": 8.9,
+        "feels_like_max": 8.1,
+        "max_uvi": 0.3,
+        "temp_diff": 2.2,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보",
+          "강풍주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑",
+          "강풍"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보",
+              "강풍주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑",
+              "강풍"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:18부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:18"
           }
         ],
         "is_night": true
@@ -293,43 +841,45 @@
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "03:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-10",
-          "pop": 0.94,
+          "pop": 1,
           "has_rain": true,
           "rain_start_time": null
         }
       ]
     },
-    "seoul_north": {
-      "id": "seoul_north",
-      "name": "서울_노원",
-      "group": "서울",
-      "display_name": "노원",
-      "lat": 37.6542,
-      "lon": 127.0568,
+    "gyeonggi_pyeongtaek": {
+      "id": "gyeonggi_pyeongtaek",
+      "name": "경기_평택",
+      "group": "경기",
+      "display_name": "평택",
+      "lat": 36.9921,
+      "lon": 127.1129,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "06:00",
-        "current_temp": 7.9,
-        "current_feels_like": 6.3,
-        "max_temp": 11.1,
-        "feels_like_max": 10.3,
-        "max_uvi": 0.4,
-        "temp_diff": 3.1,
+        "rain_start_time": "07:00",
+        "current_temp": 8.9,
+        "current_feels_like": 8.4,
+        "max_temp": 10.0,
+        "feels_like_max": 9.5,
+        "max_uvi": 0.1,
+        "temp_diff": 1.9,
         "alert_event": "풍랑주의보",
         "alert_events": [
-          "풍랑주의보"
+          "풍랑주의보",
+          "강풍주의보"
         ],
         "alert_type": "풍랑",
         "alert_types": [
-          "풍랑"
+          "풍랑",
+          "강풍"
         ],
         "preparations": [
           {
@@ -338,11 +888,241 @@
             "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
             "alert_event": "풍랑주의보",
             "alert_events": [
-              "풍랑주의보"
+              "풍랑주의보",
+              "강풍주의보"
             ],
             "alert_type": "풍랑",
             "alert_types": [
-              "풍랑"
+              "풍랑",
+              "강풍"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 7:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "07:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "07:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "03:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "gyeonggi_uijeongbu": {
+      "id": "gyeonggi_uijeongbu",
+      "name": "경기_의정부",
+      "group": "경기",
+      "display_name": "의정부",
+      "lat": 37.7381,
+      "lon": 127.0339,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "04:39",
+        "current_temp": 5.7,
+        "current_feels_like": 3.6,
+        "max_temp": 9.2,
+        "feels_like_max": 9.2,
+        "max_uvi": 0.3,
+        "temp_diff": 3.5,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보",
+          "강풍주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑",
+          "강풍"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보",
+              "강풍주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑",
+              "강풍"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:39부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:39"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "05:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "01:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "incheon_center": {
+      "id": "incheon_center",
+      "name": "인천_남동",
+      "group": "인천",
+      "display_name": "남동",
+      "lat": 37.4475,
+      "lon": 126.7314,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "07:00",
+        "current_temp": 6.0,
+        "current_feels_like": 3.7,
+        "max_temp": 9.6,
+        "feels_like_max": 7.9,
+        "max_uvi": 0.2,
+        "temp_diff": 3.6,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보",
+          "강풍주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑",
+          "강풍"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보",
+              "강풍주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑",
+              "강풍"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 7:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "07:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "07:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.93,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "incheon_west": {
+      "id": "incheon_west",
+      "name": "인천_서구",
+      "group": "인천",
+      "display_name": "서구",
+      "lat": 37.5451,
+      "lon": 126.676,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "06:00",
+        "current_temp": 5.9,
+        "current_feels_like": 3.5,
+        "max_temp": 9.8,
+        "feels_like_max": 8.2,
+        "max_uvi": 0.5,
+        "temp_diff": 3.9,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보",
+          "강풍주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑",
+          "강풍"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보",
+              "강풍주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑",
+              "강풍"
             ]
           },
           {
@@ -365,7 +1145,581 @@
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "03:00"
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.68,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "busan_center": {
+      "id": "busan_center",
+      "name": "부산_진구",
+      "group": "부산",
+      "display_name": "진구",
+      "lat": 35.1631,
+      "lon": 129.0536,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 4:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "04:00",
+        "current_temp": 13.9,
+        "current_feels_like": 13.8,
+        "max_temp": 13.9,
+        "feels_like_max": 13.8,
+        "max_uvi": 0.1,
+        "temp_diff": 2.7,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "01:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.28,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "busan_east": {
+      "id": "busan_east",
+      "name": "부산_해운대",
+      "group": "부산",
+      "display_name": "해운대",
+      "lat": 35.1631,
+      "lon": 129.1636,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 5:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "05:00",
+        "current_temp": 14.0,
+        "current_feels_like": 13.8,
+        "max_temp": 14.3,
+        "feels_like_max": 14.1,
+        "max_uvi": 0.1,
+        "temp_diff": 1.7,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 5:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "05:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "05:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.68,
+          "has_rain": true,
+          "rain_start_time": "01:00"
+        }
+      ]
+    },
+    "busan_west": {
+      "id": "busan_west",
+      "name": "부산_사상",
+      "group": "부산",
+      "display_name": "사상",
+      "lat": 35.1526,
+      "lon": 128.9911,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 4:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "04:00",
+        "current_temp": 14.0,
+        "current_feels_like": 13.9,
+        "max_temp": 14.0,
+        "feels_like_max": 13.9,
+        "max_uvi": 0.1,
+        "temp_diff": 2.7,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "01:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.18,
+          "has_rain": false,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "busan_south": {
+      "id": "busan_south",
+      "name": "부산_영도",
+      "group": "부산",
+      "display_name": "영도",
+      "lat": 35.0912,
+      "lon": 129.0679,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 4:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "04:00",
+        "current_temp": 13.7,
+        "current_feels_like": 13.6,
+        "max_temp": 14.5,
+        "feels_like_max": 14.3,
+        "max_uvi": 0.1,
+        "temp_diff": 2.8,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.42,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "daegu_center": {
+      "id": "daegu_center",
+      "name": "대구_중구",
+      "group": "대구",
+      "display_name": "중구",
+      "lat": 35.8669,
+      "lon": 128.5942,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 4:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "04:00",
+        "current_temp": 12.9,
+        "current_feels_like": 12.7,
+        "max_temp": 12.9,
+        "feels_like_max": 12.8,
+        "max_uvi": 0.1,
+        "temp_diff": 3.9,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0,
+          "has_rain": false,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "daegu_east": {
+      "id": "daegu_east",
+      "name": "대구_동구",
+      "group": "대구",
+      "display_name": "동구",
+      "lat": 35.8865,
+      "lon": 128.6355,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 4:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "04:00",
+        "current_temp": 13.0,
+        "current_feels_like": 12.8,
+        "max_temp": 13.0,
+        "feels_like_max": 12.8,
+        "max_uvi": 0.1,
+        "temp_diff": 3.9,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0,
+          "has_rain": false,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "daegu_west": {
+      "id": "daegu_west",
+      "name": "대구_달서",
+      "group": "대구",
+      "display_name": "달서",
+      "lat": 35.8299,
+      "lon": 128.5326,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 4:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "04:00",
+        "current_temp": 12.9,
+        "current_feels_like": 12.7,
+        "max_temp": 12.9,
+        "feels_like_max": 12.8,
+        "max_uvi": 0.1,
+        "temp_diff": 3.9,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0,
+          "has_rain": false,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "daejeon_center": {
+      "id": "daejeon_center",
+      "name": "대전_서구",
+      "group": "대전",
+      "display_name": "서구",
+      "lat": 36.3554,
+      "lon": 127.3838,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "04:00",
+        "current_temp": 11.3,
+        "current_feels_like": 11.0,
+        "max_temp": 11.3,
+        "feels_like_max": 11.0,
+        "max_uvi": 0.1,
+        "temp_diff": 2.8,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.14,
+          "has_rain": false,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "daejeon_yuseong": {
+      "id": "daejeon_yuseong",
+      "name": "대전_유성",
+      "group": "대전",
+      "display_name": "유성",
+      "lat": 36.3622,
+      "lon": 127.3562,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "08:00",
+        "current_temp": 11.0,
+        "current_feels_like": 10.7,
+        "max_temp": 11.0,
+        "feels_like_max": 10.7,
+        "max_uvi": 0.1,
+        "temp_diff": 2.8,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 8:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "08:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "08:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "06:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.19,
+          "has_rain": false,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "gwangju_center": {
+      "id": "gwangju_center",
+      "name": "광주_서구",
+      "group": "광주",
+      "display_name": "서구",
+      "lat": 35.152,
+      "lon": 126.8901,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": null,
+        "current_temp": 12.8,
+        "current_feels_like": 12.7,
+        "max_temp": 12.8,
+        "feels_like_max": 12.7,
+        "max_uvi": 0.8,
+        "temp_diff": 4.0,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑"
+            ]
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 0,
+          "has_rain": false,
+          "rain_start_time": null
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "01:00"
         },
         {
           "date": "2026-12-10",
@@ -375,25 +1729,527 @@
         }
       ]
     },
-    "gyeonggi_suwon": {
-      "id": "gyeonggi_suwon",
-      "name": "경기_수원",
-      "group": "경기",
-      "display_name": "수원",
-      "lat": 37.2636,
-      "lon": 127.0286,
+    "gwangju_gwangsan": {
+      "id": "gwangju_gwangsan",
+      "name": "광주_광산",
+      "group": "광주",
+      "display_name": "광산",
+      "lat": 35.1396,
+      "lon": 126.7936,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": null,
+        "current_temp": 12.2,
+        "current_feels_like": 11.9,
+        "max_temp": 12.2,
+        "feels_like_max": 11.9,
+        "max_uvi": 0.8,
+        "temp_diff": 3.7,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑"
+            ]
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 0,
+          "has_rain": false,
+          "rain_start_time": null
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "02:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "ulsan_center": {
+      "id": "ulsan_center",
+      "name": "울산_남구",
+      "group": "울산",
+      "display_name": "남구",
+      "lat": 35.5437,
+      "lon": 129.33,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 5:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "05:00",
+        "current_temp": 13.0,
+        "current_feels_like": 12.8,
+        "max_temp": 13.0,
+        "feels_like_max": 12.8,
+        "max_uvi": 0.1,
+        "temp_diff": 2.4,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 5:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "05:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "05:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "01:00"
+        }
+      ]
+    },
+    "ulsan_ulju": {
+      "id": "ulsan_ulju",
+      "name": "울산_울주",
+      "group": "울산",
+      "display_name": "울주",
+      "lat": 35.5387,
+      "lon": 129.1444,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 5:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "05:00",
+        "current_temp": 12.8,
+        "current_feels_like": 12.7,
+        "max_temp": 12.8,
+        "feels_like_max": 12.7,
+        "max_uvi": 0.1,
+        "temp_diff": 3.4,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 5:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "05:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "05:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.69,
+          "has_rain": true,
+          "rain_start_time": "03:00"
+        }
+      ]
+    },
+    "sejong_center": {
+      "id": "sejong_center",
+      "name": "세종",
+      "group": "세종",
+      "display_name": "세종",
+      "lat": 36.48,
+      "lon": 127.289,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "ALERT",
+        "title": "풍랑주의보 발령 중",
+        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+        "rain_start_time": "04:08",
+        "current_temp": 9.9,
+        "current_feels_like": 9.1,
+        "max_temp": 9.9,
+        "feels_like_max": 9.6,
+        "max_uvi": 0.1,
+        "temp_diff": 1.7,
+        "alert_event": "풍랑주의보",
+        "alert_events": [
+          "풍랑주의보"
+        ],
+        "alert_type": "풍랑",
+        "alert_types": [
+          "풍랑"
+        ],
+        "preparations": [
+          {
+            "type": "ALERT",
+            "title": "풍랑주의보 발령 중",
+            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
+            "alert_event": "풍랑주의보",
+            "alert_events": [
+              "풍랑주의보"
+            ],
+            "alert_type": "풍랑",
+            "alert_types": [
+              "풍랑"
+            ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:08부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:08"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "07:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "06:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.67,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "gangwon_chuncheon": {
+      "id": "gangwon_chuncheon",
+      "name": "강원_춘천",
+      "group": "강원",
+      "display_name": "춘천",
+      "lat": 37.8813,
+      "lon": 127.7298,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 4:02부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "04:02",
+        "current_temp": 6.1,
+        "current_feels_like": 4.4,
+        "max_temp": 6.1,
+        "feels_like_max": 4.5,
+        "max_uvi": 0.2,
+        "temp_diff": 1.9,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:02부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:02"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "05:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "gangwon_wonju": {
+      "id": "gangwon_wonju",
+      "name": "강원_원주",
+      "group": "강원",
+      "display_name": "원주",
+      "lat": 37.3422,
+      "lon": 127.9202,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 7:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "07:00",
+        "current_temp": 6.2,
+        "current_feels_like": 5.1,
+        "max_temp": 6.2,
+        "feels_like_max": 5.4,
+        "max_uvi": 0.1,
+        "temp_diff": 1.7,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 7:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "07:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "07:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "gangwon_gangneung": {
+      "id": "gangwon_gangneung",
+      "name": "강원_강릉",
+      "group": "강원",
+      "display_name": "강릉",
+      "lat": 37.7519,
+      "lon": 128.8761,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 4:02부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "04:02",
+        "current_temp": 5.9,
+        "current_feels_like": 2.6,
+        "max_temp": 6.8,
+        "feels_like_max": 4.4,
+        "max_uvi": 0.1,
+        "temp_diff": 1.3,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 4:02부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "04:02"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "04:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        }
+      ]
+    },
+    "chungbuk_cheongju": {
+      "id": "chungbuk_cheongju",
+      "name": "충북_청주",
+      "group": "충북",
+      "display_name": "청주",
+      "lat": 36.6424,
+      "lon": 127.489,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 6:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "06:00",
+        "current_temp": 9.0,
+        "current_feels_like": 8.0,
+        "max_temp": 9.2,
+        "feels_like_max": 9.2,
+        "max_uvi": 0.1,
+        "temp_diff": 1.1,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 6:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "06:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "06:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 0.49,
+          "has_rain": true,
+          "rain_start_time": null
+        }
+      ]
+    },
+    "chungbuk_chungju": {
+      "id": "chungbuk_chungju",
+      "name": "충북_충주",
+      "group": "충북",
+      "display_name": "충주",
+      "lat": 36.9911,
+      "lon": 127.926,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
+      "recommendation": {
+        "state_code": "UMBRELLA",
+        "title": "오전 7:00부터 비 소식이 있어요",
+        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+        "rain_start_time": "07:00",
+        "current_temp": 8.6,
+        "current_feels_like": 8.6,
+        "max_temp": 8.6,
+        "feels_like_max": 8.6,
+        "max_uvi": 0.1,
+        "temp_diff": 1.8,
+        "alert_event": null,
+        "preparations": [
+          {
+            "type": "UMBRELLA",
+            "title": "오전 7:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "07:00"
+          }
+        ],
+        "is_night": true
+      },
+      "forecast": [
+        {
+          "date": "2026-12-08",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "07:00"
+        },
+        {
+          "date": "2026-12-09",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        },
+        {
+          "date": "2026-12-10",
+          "pop": 1,
+          "has_rain": true,
+          "rain_start_time": "00:00"
+        }
+      ]
+    },
+    "chungnam_cheonan": {
+      "id": "chungnam_cheonan",
+      "name": "충남_천안",
+      "group": "충남",
+      "display_name": "천안",
+      "lat": 36.8151,
+      "lon": 127.1139,
+      "status": "ok",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": "07:00",
-        "current_temp": 8.7,
-        "current_feels_like": 8.2,
-        "max_temp": 10.6,
-        "feels_like_max": 9.9,
-        "max_uvi": 0.2,
+        "current_temp": 8.9,
+        "current_feels_like": 8.0,
+        "max_temp": 9.6,
+        "feels_like_max": 9.0,
+        "max_uvi": 0.1,
         "temp_diff": 2.0,
         "alert_event": "풍랑주의보",
         "alert_events": [
@@ -437,1815 +2293,7 @@
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "01:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gyeonggi_seongnam": {
-      "id": "gyeonggi_seongnam",
-      "name": "경기_성남",
-      "group": "경기",
-      "display_name": "성남",
-      "lat": 37.3827,
-      "lon": 127.1189,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "07:00",
-        "current_temp": 7.8,
-        "current_feels_like": 6.6,
-        "max_temp": 11.2,
-        "feels_like_max": 10.5,
-        "max_uvi": 0.2,
-        "temp_diff": 3.4,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 7:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "07:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "07:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
           "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gyeonggi_goyang": {
-      "id": "gyeonggi_goyang",
-      "name": "경기_고양",
-      "group": "경기",
-      "display_name": "고양",
-      "lat": 37.6583,
-      "lon": 126.832,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:47",
-        "current_temp": 7.0,
-        "current_feels_like": 3.7,
-        "max_temp": 10.6,
-        "feels_like_max": 9.7,
-        "max_uvi": 0.7,
-        "temp_diff": 3.6,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:47부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:47"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "06:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.83,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gyeonggi_yongin": {
-      "id": "gyeonggi_yongin",
-      "name": "경기_용인",
-      "group": "경기",
-      "display_name": "용인",
-      "lat": 37.241,
-      "lon": 127.1775,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 8.2,
-        "current_feels_like": 7.5,
-        "max_temp": 9.9,
-        "feels_like_max": 9.0,
-        "max_uvi": 0.2,
-        "temp_diff": 2.3,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "01:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gyeonggi_bucheon": {
-      "id": "gyeonggi_bucheon",
-      "name": "경기_부천",
-      "group": "경기",
-      "display_name": "부천",
-      "lat": 37.5034,
-      "lon": 126.766,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:51",
-        "current_temp": 7,
-        "current_feels_like": 3.8,
-        "max_temp": 10.9,
-        "feels_like_max": 9.9,
-        "max_uvi": 0.7,
-        "temp_diff": 3.9,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:51부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:51"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.87,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gyeonggi_namyangju": {
-      "id": "gyeonggi_namyangju",
-      "name": "경기_남양주",
-      "group": "경기",
-      "display_name": "남양주",
-      "lat": 37.636,
-      "lon": 127.2165,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "07:00",
-        "current_temp": 7.6,
-        "current_feels_like": 6.2,
-        "max_temp": 9.7,
-        "feels_like_max": 9.2,
-        "max_uvi": 0.4,
-        "temp_diff": 2.7,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 7:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "07:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "07:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gyeonggi_pyeongtaek": {
-      "id": "gyeonggi_pyeongtaek",
-      "name": "경기_평택",
-      "group": "경기",
-      "display_name": "평택",
-      "lat": 36.9921,
-      "lon": 127.1129,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "06:00",
-        "current_temp": 8.9,
-        "current_feels_like": 8.4,
-        "max_temp": 10.3,
-        "feels_like_max": 9.7,
-        "max_uvi": 0.1,
-        "temp_diff": 1.7,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 6:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "06:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "06:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "01:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gyeonggi_uijeongbu": {
-      "id": "gyeonggi_uijeongbu",
-      "name": "경기_의정부",
-      "group": "경기",
-      "display_name": "의정부",
-      "lat": 37.7381,
-      "lon": 127.0339,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "06:00",
-        "current_temp": 6.7,
-        "current_feels_like": 4.8,
-        "max_temp": 9.9,
-        "feels_like_max": 9.9,
-        "max_uvi": 0.4,
-        "temp_diff": 3.2,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 6:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "06:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "06:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "incheon_center": {
-      "id": "incheon_center",
-      "name": "인천_남동",
-      "group": "인천",
-      "display_name": "남동",
-      "lat": 37.4475,
-      "lon": 126.7314,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:52",
-        "current_temp": 7.0,
-        "current_feels_like": 3.8,
-        "max_temp": 10.2,
-        "feels_like_max": 9.2,
-        "max_uvi": 0.8,
-        "temp_diff": 3.2,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:52부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:52"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.93,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "incheon_west": {
-      "id": "incheon_west",
-      "name": "인천_서구",
-      "group": "인천",
-      "display_name": "서구",
-      "lat": 37.5451,
-      "lon": 126.676,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:58",
-        "current_temp": 6.9,
-        "current_feels_like": 3.6,
-        "max_temp": 10.5,
-        "feels_like_max": 9.6,
-        "max_uvi": 0.7,
-        "temp_diff": 3.6,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:58부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:58"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.68,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "busan_center": {
-      "id": "busan_center",
-      "name": "부산_진구",
-      "group": "부산",
-      "display_name": "진구",
-      "lat": 35.1631,
-      "lon": 129.0536,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 14.9,
-        "current_feels_like": 14.9,
-        "max_temp": 14.9,
-        "feels_like_max": 14.9,
-        "max_uvi": 0.1,
-        "temp_diff": 2.7,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.28,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "busan_east": {
-      "id": "busan_east",
-      "name": "부산_해운대",
-      "group": "부산",
-      "display_name": "해운대",
-      "lat": 35.1631,
-      "lon": 129.1636,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 15.0,
-        "current_feels_like": 14.9,
-        "max_temp": 15.0,
-        "feels_like_max": 14.9,
-        "max_uvi": 0.1,
-        "temp_diff": 1.6,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.68,
-          "has_rain": true,
-          "rain_start_time": "01:00"
-        }
-      ]
-    },
-    "busan_west": {
-      "id": "busan_west",
-      "name": "부산_사상",
-      "group": "부산",
-      "display_name": "사상",
-      "lat": 35.1526,
-      "lon": 128.9911,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 15.0,
-        "current_feels_like": 15,
-        "max_temp": 15.0,
-        "feels_like_max": 15,
-        "max_uvi": 0.1,
-        "temp_diff": 2.6,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.18,
-          "has_rain": false,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "busan_south": {
-      "id": "busan_south",
-      "name": "부산_영도",
-      "group": "부산",
-      "display_name": "영도",
-      "lat": 35.0912,
-      "lon": 129.0679,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 14.7,
-        "current_feels_like": 14.7,
-        "max_temp": 14.7,
-        "feels_like_max": 14.7,
-        "max_uvi": 0.1,
-        "temp_diff": 1.7,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.42,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "daegu_center": {
-      "id": "daegu_center",
-      "name": "대구_중구",
-      "group": "대구",
-      "display_name": "중구",
-      "lat": 35.8669,
-      "lon": 128.5942,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 13.9,
-        "current_feels_like": 13.8,
-        "max_temp": 13.9,
-        "feels_like_max": 13.8,
-        "max_uvi": 0.1,
-        "temp_diff": 4.2,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0,
-          "has_rain": false,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "daegu_east": {
-      "id": "daegu_east",
-      "name": "대구_동구",
-      "group": "대구",
-      "display_name": "동구",
-      "lat": 35.8865,
-      "lon": 128.6355,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 14.0,
-        "current_feels_like": 13.9,
-        "max_temp": 14.0,
-        "feels_like_max": 13.9,
-        "max_uvi": 0.1,
-        "temp_diff": 4.2,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0,
-          "has_rain": false,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "daegu_west": {
-      "id": "daegu_west",
-      "name": "대구_달서",
-      "group": "대구",
-      "display_name": "달서",
-      "lat": 35.8299,
-      "lon": 128.5326,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 13.9,
-        "current_feels_like": 13.8,
-        "max_temp": 13.9,
-        "feels_like_max": 13.8,
-        "max_uvi": 0.1,
-        "temp_diff": 4.4,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0,
-          "has_rain": false,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "daejeon_center": {
-      "id": "daejeon_center",
-      "name": "대전_서구",
-      "group": "대전",
-      "display_name": "서구",
-      "lat": 36.3554,
-      "lon": 127.3838,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 11.3,
-        "current_feels_like": 11.1,
-        "max_temp": 11.3,
-        "feels_like_max": 11.1,
-        "max_uvi": 0.2,
-        "temp_diff": 2.3,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.14,
-          "has_rain": false,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "daejeon_yuseong": {
-      "id": "daejeon_yuseong",
-      "name": "대전_유성",
-      "group": "대전",
-      "display_name": "유성",
-      "lat": 36.3622,
-      "lon": 127.3562,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "06:00",
-        "current_temp": 11.1,
-        "current_feels_like": 10.9,
-        "max_temp": 11.1,
-        "feels_like_max": 10.9,
-        "max_uvi": 0.2,
-        "temp_diff": 2.3,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 6:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "06:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "06:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.19,
-          "has_rain": false,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gwangju_center": {
-      "id": "gwangju_center",
-      "name": "광주_서구",
-      "group": "광주",
-      "display_name": "서구",
-      "lat": 35.152,
-      "lon": 126.8901,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "23:00",
-        "current_temp": 13.1,
-        "current_feels_like": 13.0,
-        "max_temp": 13.1,
-        "feels_like_max": 13.0,
-        "max_uvi": 0.7,
-        "temp_diff": 3.5,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오후 11:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "23:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 0.33,
-          "has_rain": true,
-          "rain_start_time": "23:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "04:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gwangju_gwangsan": {
-      "id": "gwangju_gwangsan",
-      "name": "광주_광산",
-      "group": "광주",
-      "display_name": "광산",
-      "lat": 35.1396,
-      "lon": 126.7936,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "23:00",
-        "current_temp": 12.1,
-        "current_feels_like": 11.9,
-        "max_temp": 12.1,
-        "feels_like_max": 11.9,
-        "max_uvi": 0.7,
-        "temp_diff": 3.0,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오후 11:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "23:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 0.27,
-          "has_rain": true,
-          "rain_start_time": "23:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "04:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "ulsan_center": {
-      "id": "ulsan_center",
-      "name": "울산_남구",
-      "group": "울산",
-      "display_name": "남구",
-      "lat": 35.5437,
-      "lon": 129.33,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 12.6,
-        "current_feels_like": 12.3,
-        "max_temp": 12.8,
-        "feels_like_max": 12.5,
-        "max_uvi": 0.1,
-        "temp_diff": 1.4,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "01:00"
-        }
-      ]
-    },
-    "ulsan_ulju": {
-      "id": "ulsan_ulju",
-      "name": "울산_울주",
-      "group": "울산",
-      "display_name": "울주",
-      "lat": 35.5387,
-      "lon": 129.1444,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 12,
-        "current_feels_like": 11.8,
-        "max_temp": 12.2,
-        "feels_like_max": 11.9,
-        "max_uvi": 0.1,
-        "temp_diff": 1.9,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.69,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "sejong_center": {
-      "id": "sejong_center",
-      "name": "세종",
-      "group": "세종",
-      "display_name": "세종",
-      "lat": 36.48,
-      "lon": 127.289,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "06:00",
-        "current_temp": 10.5,
-        "current_feels_like": 10.1,
-        "max_temp": 10.5,
-        "feels_like_max": 10.1,
-        "max_uvi": 0.2,
-        "temp_diff": 1.9,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 6:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "06:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "06:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "01:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.67,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gangwon_chuncheon": {
-      "id": "gangwon_chuncheon",
-      "name": "강원_춘천",
-      "group": "강원",
-      "display_name": "춘천",
-      "lat": 37.8813,
-      "lon": 127.7298,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 6.2,
-        "current_feels_like": 4.8,
-        "max_temp": 6.2,
-        "feels_like_max": 5.0,
-        "max_uvi": 0.4,
-        "temp_diff": 1.6,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "03:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gangwon_wonju": {
-      "id": "gangwon_wonju",
-      "name": "강원_원주",
-      "group": "강원",
-      "display_name": "원주",
-      "lat": 37.3422,
-      "lon": 127.9202,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 6.0,
-        "current_feels_like": 5.0,
-        "max_temp": 6.0,
-        "feels_like_max": 5.5,
-        "max_uvi": 0.1,
-        "temp_diff": 1.5,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "gangwon_gangneung": {
-      "id": "gangwon_gangneung",
-      "name": "강원_강릉",
-      "group": "강원",
-      "display_name": "강릉",
-      "lat": 37.7519,
-      "lon": 128.8761,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 5.8,
-        "current_feels_like": 2.1,
-        "max_temp": 6.3,
-        "feels_like_max": 3.8,
-        "max_uvi": 0.1,
-        "temp_diff": 0.8,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        }
-      ]
-    },
-    "chungbuk_cheongju": {
-      "id": "chungbuk_cheongju",
-      "name": "충북_청주",
-      "group": "충북",
-      "display_name": "청주",
-      "lat": 36.6424,
-      "lon": 127.489,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 6:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "06:00",
-        "current_temp": 9.0,
-        "current_feels_like": 7.3,
-        "max_temp": 9.3,
-        "feels_like_max": 8.9,
-        "max_uvi": 0.1,
-        "temp_diff": 1.0,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 6:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "06:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "06:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 0.49,
-          "has_rain": true,
-          "rain_start_time": null
-        }
-      ]
-    },
-    "chungbuk_chungju": {
-      "id": "chungbuk_chungju",
-      "name": "충북_충주",
-      "group": "충북",
-      "display_name": "충주",
-      "lat": 36.9911,
-      "lon": 127.926,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 8.7,
-        "current_feels_like": 8.7,
-        "max_temp": 8.8,
-        "feels_like_max": 8.8,
-        "max_uvi": 0.1,
-        "temp_diff": 1.5,
-        "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        },
-        {
-          "date": "2026-12-10",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "00:00"
-        }
-      ]
-    },
-    "chungnam_cheonan": {
-      "id": "chungnam_cheonan",
-      "name": "충남_천안",
-      "group": "충남",
-      "display_name": "천안",
-      "lat": 36.8151,
-      "lon": 127.1139,
-      "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
-      "recommendation": {
-        "state_code": "ALERT",
-        "title": "풍랑주의보 발령 중",
-        "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:23",
-        "current_temp": 9,
-        "current_feels_like": 8.2,
-        "max_temp": 9.7,
-        "feels_like_max": 8.6,
-        "max_uvi": 0.1,
-        "temp_diff": 1.6,
-        "alert_event": "풍랑주의보",
-        "alert_events": [
-          "풍랑주의보"
-        ],
-        "alert_type": "풍랑",
-        "alert_types": [
-          "풍랑"
-        ],
-        "preparations": [
-          {
-            "type": "ALERT",
-            "title": "풍랑주의보 발령 중",
-            "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-            "alert_event": "풍랑주의보",
-            "alert_events": [
-              "풍랑주의보"
-            ],
-            "alert_type": "풍랑",
-            "alert_types": [
-              "풍랑"
-            ]
-          },
-          {
-            "type": "UMBRELLA",
-            "title": "오전 2:23부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:23"
-          }
-        ],
-        "is_night": true
-      },
-      "forecast": [
-        {
-          "date": "2026-12-08",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "06:00"
-        },
-        {
-          "date": "2026-12-09",
-          "pop": 1,
-          "has_rain": true,
-          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-10",
@@ -2263,18 +2311,18 @@
       "lat": 36.7898,
       "lon": 127.0018,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:27",
-        "current_temp": 9.4,
-        "current_feels_like": 8.3,
-        "max_temp": 10.1,
-        "feels_like_max": 9.6,
+        "rain_start_time": "07:00",
+        "current_temp": 9.2,
+        "current_feels_like": 8.5,
+        "max_temp": 9.9,
+        "feels_like_max": 9.0,
         "max_uvi": 0.1,
-        "temp_diff": 1.6,
+        "temp_diff": 2.0,
         "alert_event": "풍랑주의보",
         "alert_events": [
           "풍랑주의보"
@@ -2299,9 +2347,9 @@
           },
           {
             "type": "UMBRELLA",
-            "title": "오전 2:27부터 비 소식이 있어요",
+            "title": "오전 7:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:27"
+            "rain_start_time": "07:00"
           }
         ],
         "is_night": true
@@ -2311,13 +2359,13 @@
           "date": "2026-12-08",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "06:00"
+          "rain_start_time": "07:00"
         },
         {
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "02:00"
+          "rain_start_time": "03:00"
         },
         {
           "date": "2026-12-10",
@@ -2335,18 +2383,18 @@
       "lat": 36.7801,
       "lon": 126.4503,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": "06:00",
-        "current_temp": 8.7,
-        "current_feels_like": 6.2,
-        "max_temp": 8.8,
-        "feels_like_max": 7.0,
-        "max_uvi": 0.6,
-        "temp_diff": 1.2,
+        "current_temp": 8.6,
+        "current_feels_like": 5.9,
+        "max_temp": 8.6,
+        "feels_like_max": 6.7,
+        "max_uvi": 0.2,
+        "temp_diff": 1.6,
         "alert_event": "풍랑주의보",
         "alert_events": [
           "풍랑주의보"
@@ -2407,41 +2455,34 @@
       "lat": 35.8242,
       "lon": 127.148,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
-        "state_code": "UMBRELLA",
-        "title": "오후 1:00부터 비 소식이 있어요",
-        "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "13:00",
-        "current_temp": 13.2,
-        "current_feels_like": 13.1,
-        "max_temp": 13.2,
-        "feels_like_max": 13.1,
-        "max_uvi": 0.3,
-        "temp_diff": 4.2,
+        "state_code": "NONE",
+        "title": "가볍게 빈손으로 나가도 좋아요",
+        "message": "날씨가 쾌적하여 기분 좋은 외출이 될 거예요.",
+        "rain_start_time": null,
+        "current_temp": 12.4,
+        "current_feels_like": 12.2,
+        "max_temp": 12.4,
+        "feels_like_max": 12.2,
+        "max_uvi": 0.1,
+        "temp_diff": 4.6,
         "alert_event": null,
-        "preparations": [
-          {
-            "type": "UMBRELLA",
-            "title": "오후 1:00부터 비 소식이 있어요",
-            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "13:00"
-          }
-        ],
+        "preparations": [],
         "is_night": true
       },
       "forecast": [
         {
           "date": "2026-12-08",
-          "pop": 0.49,
-          "has_rain": true,
-          "rain_start_time": "13:00"
+          "pop": 0,
+          "has_rain": false,
+          "rain_start_time": null
         },
         {
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "02:00"
         },
         {
           "date": "2026-12-10",
@@ -2459,18 +2500,18 @@
       "lat": 35.9677,
       "lon": 126.7366,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오전 7:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "07:00",
         "current_temp": 12.0,
-        "current_feels_like": 11.7,
+        "current_feels_like": 11.5,
         "max_temp": 12.0,
-        "feels_like_max": 11.7,
-        "max_uvi": 0.5,
-        "temp_diff": 3.1,
+        "feels_like_max": 11.5,
+        "max_uvi": 0.3,
+        "temp_diff": 3.6,
         "alert_event": null,
         "preparations": [
           {
@@ -2493,7 +2534,7 @@
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "02:00"
+          "rain_start_time": "04:00"
         },
         {
           "date": "2026-12-10",
@@ -2511,18 +2552,18 @@
       "lat": 35.9483,
       "lon": 126.9578,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 1:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "13:00",
-        "current_temp": 12.7,
-        "current_feels_like": 12.5,
-        "max_temp": 12.7,
-        "feels_like_max": 12.5,
-        "max_uvi": 0.5,
-        "temp_diff": 4.1,
+        "current_temp": 12.1,
+        "current_feels_like": 11.8,
+        "max_temp": 12.1,
+        "feels_like_max": 11.8,
+        "max_uvi": 0.3,
+        "temp_diff": 4.2,
         "alert_event": null,
         "preparations": [
           {
@@ -2537,7 +2578,7 @@
       "forecast": [
         {
           "date": "2026-12-08",
-          "pop": 0.24,
+          "pop": 0.2,
           "has_rain": true,
           "rain_start_time": "13:00"
         },
@@ -2545,7 +2586,7 @@
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "02:00"
+          "rain_start_time": "06:00"
         },
         {
           "date": "2026-12-10",
@@ -2563,18 +2604,18 @@
       "lat": 34.8118,
       "lon": 126.3922,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": null,
+        "rain_start_time": "22:00",
         "current_temp": 11.8,
-        "current_feels_like": 11.7,
+        "current_feels_like": 11.3,
         "max_temp": 11.8,
-        "feels_like_max": 11.7,
-        "max_uvi": 1.0,
-        "temp_diff": 1.8,
+        "feels_like_max": 11.3,
+        "max_uvi": 1.1,
+        "temp_diff": 2.2,
         "alert_event": "풍랑주의보",
         "alert_events": [
           "풍랑주의보"
@@ -2596,6 +2637,12 @@
             "alert_types": [
               "풍랑"
             ]
+          },
+          {
+            "type": "UMBRELLA",
+            "title": "오후 10:00부터 비 소식이 있어요",
+            "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
+            "rain_start_time": "22:00"
           }
         ],
         "is_night": true
@@ -2605,7 +2652,7 @@
           "date": "2026-12-08",
           "pop": 0.2,
           "has_rain": true,
-          "rain_start_time": null
+          "rain_start_time": "22:00"
         },
         {
           "date": "2026-12-09",
@@ -2629,18 +2676,18 @@
       "lat": 34.7604,
       "lon": 127.6622,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 14.1,
-        "current_feels_like": 14.1,
-        "max_temp": 14.3,
-        "feels_like_max": 14.2,
-        "max_uvi": 0.5,
-        "temp_diff": 2.7,
+        "rain_start_time": "21:00",
+        "current_temp": 14.6,
+        "current_feels_like": 14.6,
+        "max_temp": 14.6,
+        "feels_like_max": 14.6,
+        "max_uvi": 1.1,
+        "temp_diff": 3.3,
         "alert_event": "풍랑주의보",
         "alert_events": [
           "풍랑주의보"
@@ -2665,9 +2712,9 @@
           },
           {
             "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
+            "title": "오후 9:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
+            "rain_start_time": "21:00"
           }
         ],
         "is_night": true
@@ -2675,15 +2722,15 @@
       "forecast": [
         {
           "date": "2026-12-08",
-          "pop": 0.94,
+          "pop": 0.9,
           "has_rain": true,
-          "rain_start_time": "02:00"
+          "rain_start_time": "21:00"
         },
         {
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "07:00"
+          "rain_start_time": "00:00"
         },
         {
           "date": "2026-12-10",
@@ -2701,18 +2748,18 @@
       "lat": 34.9506,
       "lon": 127.4872,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "14:00",
-        "current_temp": 14.6,
-        "current_feels_like": 14.6,
-        "max_temp": 14.6,
-        "feels_like_max": 14.7,
-        "max_uvi": 0.9,
-        "temp_diff": 3.4,
+        "rain_start_time": "23:00",
+        "current_temp": 14.7,
+        "current_feels_like": 14.8,
+        "max_temp": 14.7,
+        "feels_like_max": 14.8,
+        "max_uvi": 0.7,
+        "temp_diff": 4.3,
         "alert_event": "풍랑주의보",
         "alert_events": [
           "풍랑주의보"
@@ -2737,9 +2784,9 @@
           },
           {
             "type": "UMBRELLA",
-            "title": "오후 2:00부터 비 소식이 있어요",
+            "title": "오후 11:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "14:00"
+            "rain_start_time": "23:00"
           }
         ],
         "is_night": true
@@ -2747,9 +2794,9 @@
       "forecast": [
         {
           "date": "2026-12-08",
-          "pop": 0.38,
+          "pop": 0.3,
           "has_rain": true,
-          "rain_start_time": "14:00"
+          "rain_start_time": "23:00"
         },
         {
           "date": "2026-12-09",
@@ -2773,25 +2820,25 @@
       "lat": 36.019,
       "lon": 129.3435,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
+        "title": "오전 4:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 12.2,
-        "current_feels_like": 11.9,
-        "max_temp": 12.3,
-        "feels_like_max": 12.1,
-        "max_uvi": 0.2,
-        "temp_diff": 1.9,
+        "rain_start_time": "04:00",
+        "current_temp": 12.4,
+        "current_feels_like": 12.2,
+        "max_temp": 12.6,
+        "feels_like_max": 12.4,
+        "max_uvi": 0.1,
+        "temp_diff": 2.4,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
+            "title": "오전 4:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
+            "rain_start_time": "04:00"
           }
         ],
         "is_night": true
@@ -2801,7 +2848,7 @@
           "date": "2026-12-08",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "02:00"
+          "rain_start_time": "04:00"
         },
         {
           "date": "2026-12-09",
@@ -2813,7 +2860,7 @@
           "date": "2026-12-10",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": null
+          "rain_start_time": "03:00"
         }
       ]
     },
@@ -2825,25 +2872,25 @@
       "lat": 36.1195,
       "lon": 128.3445,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 3:00부터 비 소식이 있어요",
+        "title": "오전 4:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "03:00",
+        "rain_start_time": "04:00",
         "current_temp": 12.8,
         "current_feels_like": 12.7,
         "max_temp": 12.8,
         "feels_like_max": 12.7,
         "max_uvi": 0.1,
-        "temp_diff": 3.9,
+        "temp_diff": 4.2,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 3:00부터 비 소식이 있어요",
+            "title": "오전 4:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "03:00"
+            "rain_start_time": "04:00"
           }
         ],
         "is_night": true
@@ -2853,7 +2900,7 @@
           "date": "2026-12-08",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "03:00"
+          "rain_start_time": "04:00"
         },
         {
           "date": "2026-12-09",
@@ -2877,25 +2924,25 @@
       "lat": 36.5684,
       "lon": 128.7294,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
+        "title": "오전 4:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
+        "rain_start_time": "04:00",
         "current_temp": 10.8,
         "current_feels_like": 10.5,
         "max_temp": 10.8,
         "feels_like_max": 10.5,
-        "max_uvi": 0.2,
-        "temp_diff": 3.1,
+        "max_uvi": 0.1,
+        "temp_diff": 3.7,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
+            "title": "오전 4:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
+            "rain_start_time": "04:00"
           }
         ],
         "is_night": true
@@ -2905,7 +2952,7 @@
           "date": "2026-12-08",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "02:00"
+          "rain_start_time": "04:00"
         },
         {
           "date": "2026-12-09",
@@ -2929,25 +2976,25 @@
       "lat": 35.2279,
       "lon": 128.6811,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 2:00부터 비 소식이 있어요",
+        "title": "오전 6:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "02:00",
-        "current_temp": 14.8,
-        "current_feels_like": 15.0,
-        "max_temp": 14.8,
-        "feels_like_max": 15.0,
+        "rain_start_time": "06:00",
+        "current_temp": 13.8,
+        "current_feels_like": 13.8,
+        "max_temp": 14.1,
+        "feels_like_max": 14.0,
         "max_uvi": 0.1,
-        "temp_diff": 3.1,
+        "temp_diff": 3.0,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
+            "title": "오전 6:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
+            "rain_start_time": "06:00"
           }
         ],
         "is_night": true
@@ -2957,13 +3004,13 @@
           "date": "2026-12-08",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "02:00"
+          "rain_start_time": "06:00"
         },
         {
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "00:00"
+          "rain_start_time": "09:00"
         },
         {
           "date": "2026-12-10",
@@ -2981,25 +3028,25 @@
       "lat": 35.1802,
       "lon": 128.1076,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
-        "title": "오전 9:00부터 비 소식이 있어요",
+        "title": "오전 7:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-        "rain_start_time": "09:00",
-        "current_temp": 13.0,
-        "current_feels_like": 12.9,
-        "max_temp": 13.1,
-        "feels_like_max": 13.0,
+        "rain_start_time": "07:00",
+        "current_temp": 13.3,
+        "current_feels_like": 13.2,
+        "max_temp": 13.9,
+        "feels_like_max": 13.9,
         "max_uvi": 0.1,
-        "temp_diff": 3.4,
+        "temp_diff": 4.3,
         "alert_event": null,
         "preparations": [
           {
             "type": "UMBRELLA",
-            "title": "오전 9:00부터 비 소식이 있어요",
+            "title": "오전 7:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "09:00"
+            "rain_start_time": "07:00"
           }
         ],
         "is_night": true
@@ -3009,13 +3056,13 @@
           "date": "2026-12-08",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "09:00"
+          "rain_start_time": "07:00"
         },
         {
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "07:00"
+          "rain_start_time": "00:00"
         },
         {
           "date": "2026-12-10",
@@ -3033,18 +3080,18 @@
       "lat": 33.4996,
       "lon": 126.5312,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
-        "rain_start_time": "02:00",
+        "rain_start_time": "04:00",
         "current_temp": 14.7,
         "current_feels_like": 14.6,
-        "max_temp": 14.8,
-        "feels_like_max": 14.7,
-        "max_uvi": 1.4,
-        "temp_diff": 3.6,
+        "max_temp": 14.7,
+        "feels_like_max": 14.6,
+        "max_uvi": 1.2,
+        "temp_diff": 4.1,
         "alert_event": "풍랑주의보",
         "alert_events": [
           "풍랑주의보",
@@ -3073,9 +3120,9 @@
           },
           {
             "type": "UMBRELLA",
-            "title": "오전 2:00부터 비 소식이 있어요",
+            "title": "오전 4:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
-            "rain_start_time": "02:00"
+            "rain_start_time": "04:00"
           }
         ],
         "is_night": true
@@ -3083,15 +3130,15 @@
       "forecast": [
         {
           "date": "2026-12-08",
-          "pop": 0.63,
+          "pop": 0.71,
           "has_rain": true,
-          "rain_start_time": "02:00"
+          "rain_start_time": "04:00"
         },
         {
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "04:00"
+          "rain_start_time": "06:00"
         },
         {
           "date": "2026-12-10",
@@ -3109,7 +3156,7 @@
       "lat": 33.2541,
       "lon": 126.5601,
       "status": "ok",
-      "fetched_at": "2026-12-08T02:01:53+09:00",
+      "fetched_at": "2026-12-08T04:02:19+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "풍랑주의보 발령 중",
@@ -3117,10 +3164,10 @@
         "rain_start_time": null,
         "current_temp": 14.7,
         "current_feels_like": 14.4,
-        "max_temp": 16.1,
-        "feels_like_max": 15.7,
-        "max_uvi": 1.4,
-        "temp_diff": 2.8,
+        "max_temp": 15.9,
+        "feels_like_max": 15.6,
+        "max_uvi": 1.2,
+        "temp_diff": 3.2,
         "alert_event": "풍랑주의보",
         "alert_events": [
           "풍랑주의보",
@@ -3161,7 +3208,7 @@
           "date": "2026-12-09",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": "04:00"
+          "rain_start_time": "05:00"
         },
         {
           "date": "2026-12-10",
