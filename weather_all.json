@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.1",
-    "updated_at": "2026-12-30T06:10:44+09:00",
+    "updated_at": "2026-12-30T08:06:09+09:00",
     "status": "ok",
     "source": "OpenWeatherMap One Call API 3.0 50 + KMA Alerts (Hybrid Real Data - 50/50)",
     "providers": {
@@ -23,18 +23,18 @@
       "lat": 37.57,
       "lon": 126.9796,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -6.2,
-        "current_feels_like": -6.2,
-        "max_temp": 4.7,
-        "feels_like_max": 4.7,
+        "current_temp": -7.2,
+        "current_feels_like": -10.0,
+        "max_temp": 4.6,
+        "feels_like_max": 4.6,
         "max_uvi": 1.8,
-        "temp_diff": 11.0,
+        "temp_diff": 11.8,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -59,7 +59,7 @@
           },
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "title": "낮과 밤의 기온 차가 12°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -94,7 +94,7 @@
       "lat": 37.4979,
       "lon": 127.0276,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
@@ -165,18 +165,18 @@
       "lat": 37.5145,
       "lon": 127.1066,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -6.0,
-        "current_feels_like": -6.0,
+        "current_temp": -6.2,
+        "current_feels_like": -6.2,
         "max_temp": 4.8,
         "feels_like_max": 4.8,
         "max_uvi": 1.8,
-        "temp_diff": 10.8,
+        "temp_diff": 11.0,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -236,18 +236,18 @@
       "lat": 37.5509,
       "lon": 126.8495,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -6.0,
-        "current_feels_like": -6.0,
-        "max_temp": 5.4,
-        "feels_like_max": 5.4,
+        "current_temp": -7.0,
+        "current_feels_like": -9.8,
+        "max_temp": 5.2,
+        "feels_like_max": 5.2,
         "max_uvi": 1.8,
-        "temp_diff": 11.4,
+        "temp_diff": 12.2,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -272,7 +272,7 @@
           },
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "title": "낮과 밤의 기온 차가 12°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -307,7 +307,7 @@
       "lat": 37.6542,
       "lon": 127.0568,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
@@ -378,18 +378,18 @@
       "lat": 37.2636,
       "lon": 127.0286,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -6.3,
-        "current_feels_like": -6.3,
+        "current_temp": -6.8,
+        "current_feels_like": -11.7,
         "max_temp": 4.4,
         "feels_like_max": 4.4,
         "max_uvi": 1.9,
-        "temp_diff": 10.7,
+        "temp_diff": 11.2,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -449,7 +449,7 @@
       "lat": 37.3827,
       "lon": 127.1189,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
@@ -457,10 +457,10 @@
         "rain_start_time": null,
         "current_temp": -6.2,
         "current_feels_like": -6.2,
-        "max_temp": 4.5,
-        "feels_like_max": 4.5,
+        "max_temp": 4.4,
+        "feels_like_max": 4.4,
         "max_uvi": 1.9,
-        "temp_diff": 10.6,
+        "temp_diff": 10.5,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -520,18 +520,18 @@
       "lat": 37.6583,
       "lon": 126.832,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -6.0,
-        "current_feels_like": -6.0,
-        "max_temp": 5.2,
-        "feels_like_max": 5.2,
+        "current_temp": -7.0,
+        "current_feels_like": -9.8,
+        "max_temp": 4.4,
+        "feels_like_max": 4.4,
         "max_uvi": 1.8,
-        "temp_diff": 11.2,
+        "temp_diff": 11.4,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -591,18 +591,18 @@
       "lat": 37.241,
       "lon": 127.1775,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -6.8,
-        "current_feels_like": -6.8,
+        "current_temp": -7.8,
+        "current_feels_like": -7.8,
         "max_temp": 3.5,
         "feels_like_max": 3.5,
         "max_uvi": 1.9,
-        "temp_diff": 10.3,
+        "temp_diff": 11.3,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -627,7 +627,7 @@
           },
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 10°C나 돼요",
+            "title": "낮과 밤의 기온 차가 11°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -662,18 +662,18 @@
       "lat": 37.5034,
       "lon": 126.766,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -6,
-        "current_feels_like": -6,
-        "max_temp": 5.4,
-        "feels_like_max": 5.4,
+        "current_temp": -7,
+        "current_feels_like": -9.8,
+        "max_temp": 4.5,
+        "feels_like_max": 4.5,
         "max_uvi": 1.8,
-        "temp_diff": 11.4,
+        "temp_diff": 11.5,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -733,7 +733,7 @@
       "lat": 37.636,
       "lon": 127.2165,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
@@ -741,10 +741,10 @@
         "rain_start_time": null,
         "current_temp": -6.4,
         "current_feels_like": -6.4,
-        "max_temp": 3.1,
-        "feels_like_max": 3.1,
+        "max_temp": 3.0,
+        "feels_like_max": 3.0,
         "max_uvi": 1.8,
-        "temp_diff": 9.7,
+        "temp_diff": 10.0,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -799,18 +799,18 @@
       "lat": 36.9921,
       "lon": 127.1129,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -4.5,
-        "current_feels_like": -7.7,
+        "current_temp": -5.3,
+        "current_feels_like": -8.8,
         "max_temp": 5.4,
         "feels_like_max": 5.4,
         "max_uvi": 2,
-        "temp_diff": 10.0,
+        "temp_diff": 10.7,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -835,7 +835,7 @@
           },
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 10°C나 돼요",
+            "title": "낮과 밤의 기온 차가 11°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -870,18 +870,18 @@
       "lat": 37.7381,
       "lon": 127.0339,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -6.3,
-        "current_feels_like": -6.3,
-        "max_temp": 4.0,
-        "feels_like_max": 4.0,
+        "current_temp": -7.3,
+        "current_feels_like": -7.3,
+        "max_temp": 3.7,
+        "feels_like_max": 3.7,
         "max_uvi": 1.8,
-        "temp_diff": 10.3,
+        "temp_diff": 11.0,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -906,7 +906,7 @@
           },
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 10°C나 돼요",
+            "title": "낮과 밤의 기온 차가 11°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -941,18 +941,18 @@
       "lat": 37.4475,
       "lon": 126.7314,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -6.0,
-        "current_feels_like": -6.0,
-        "max_temp": 4.7,
+        "current_temp": -7.0,
+        "current_feels_like": -9.8,
+        "max_temp": 4.0,
         "feels_like_max": 4.0,
         "max_uvi": 1.8,
-        "temp_diff": 10.7,
+        "temp_diff": 11.0,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -1012,18 +1012,18 @@
       "lat": 37.5451,
       "lon": 126.676,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "한파주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -6.1,
-        "current_feels_like": -6.1,
-        "max_temp": 5.2,
+        "current_temp": -7.1,
+        "current_feels_like": -9.9,
+        "max_temp": 4.5,
         "feels_like_max": 4.5,
         "max_uvi": 1.8,
-        "temp_diff": 11.3,
+        "temp_diff": 11.6,
         "alert_event": "한파주의보",
         "alert_events": [
           "한파주의보"
@@ -1048,7 +1048,7 @@
           },
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "title": "낮과 밤의 기온 차가 12°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -1083,18 +1083,18 @@
       "lat": 35.1631,
       "lon": 129.0536,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "NONE",
         "title": "가볍게 빈손으로 나가도 좋아요",
         "message": "날씨가 쾌적하여 기분 좋은 외출이 될 거예요.",
         "rain_start_time": null,
-        "current_temp": -1.1,
-        "current_feels_like": -4.4,
+        "current_temp": -3.1,
+        "current_feels_like": -6.2,
         "max_temp": 6.1,
         "feels_like_max": 5.3,
         "max_uvi": 2.3,
-        "temp_diff": 8.7,
+        "temp_diff": 9.3,
         "alert_event": null,
         "preparations": [],
         "is_night": false
@@ -1128,20 +1128,26 @@
       "lat": 35.1631,
       "lon": 129.1636,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
-        "state_code": "NONE",
-        "title": "가볍게 빈손으로 나가도 좋아요",
-        "message": "날씨가 쾌적하여 기분 좋은 외출이 될 거예요.",
+        "state_code": "JACKET",
+        "title": "낮과 밤의 기온 차가 10°C나 돼요",
+        "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -1.0,
-        "current_feels_like": -1.0,
+        "current_temp": -3.0,
+        "current_feels_like": -5.1,
         "max_temp": 7.4,
         "feels_like_max": 5.9,
         "max_uvi": 2.3,
-        "temp_diff": 8.9,
+        "temp_diff": 10.4,
         "alert_event": null,
-        "preparations": [],
+        "preparations": [
+          {
+            "type": "JACKET",
+            "title": "낮과 밤의 기온 차가 10°C나 돼요",
+            "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
+          }
+        ],
         "is_night": false
       },
       "forecast": [
@@ -1173,18 +1179,18 @@
       "lat": 35.1526,
       "lon": 128.9911,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "NONE",
         "title": "가볍게 빈손으로 나가도 좋아요",
         "message": "날씨가 쾌적하여 기분 좋은 외출이 될 거예요.",
         "rain_start_time": null,
-        "current_temp": -1.0,
-        "current_feels_like": -4.3,
+        "current_temp": -3.0,
+        "current_feels_like": -6.0,
         "max_temp": 6.3,
         "feels_like_max": 5.6,
         "max_uvi": 2.3,
-        "temp_diff": 8.7,
+        "temp_diff": 9.4,
         "alert_event": null,
         "preparations": [],
         "is_night": false
@@ -1218,20 +1224,26 @@
       "lat": 35.0912,
       "lon": 129.0679,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
-        "state_code": "NONE",
-        "title": "가볍게 빈손으로 나가도 좋아요",
-        "message": "날씨가 쾌적하여 기분 좋은 외출이 될 거예요.",
+        "state_code": "JACKET",
+        "title": "낮과 밤의 기온 차가 10°C나 돼요",
+        "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -1.3,
-        "current_feels_like": -4.6,
+        "current_temp": -3.3,
+        "current_feels_like": -6.3,
         "max_temp": 6.9,
         "feels_like_max": 5.8,
         "max_uvi": 2.3,
-        "temp_diff": 8.2,
+        "temp_diff": 10.2,
         "alert_event": null,
-        "preparations": [],
+        "preparations": [
+          {
+            "type": "JACKET",
+            "title": "낮과 밤의 기온 차가 10°C나 돼요",
+            "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
+          }
+        ],
         "is_night": false
       },
       "forecast": [
@@ -1263,7 +1275,7 @@
       "lat": 35.8669,
       "lon": 128.5942,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 8:00부터 비 소식이 있어요",
@@ -1274,7 +1286,7 @@
         "max_temp": 5.5,
         "feels_like_max": 5.5,
         "max_uvi": 2.2,
-        "temp_diff": 11.2,
+        "temp_diff": 11.3,
         "alert_event": null,
         "preparations": [
           {
@@ -1320,7 +1332,7 @@
       "lat": 35.8865,
       "lon": 128.6355,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 8:00부터 비 소식이 있어요",
@@ -1331,7 +1343,7 @@
         "max_temp": 5.8,
         "feels_like_max": 5.8,
         "max_uvi": 2.2,
-        "temp_diff": 11.5,
+        "temp_diff": 11.7,
         "alert_event": null,
         "preparations": [
           {
@@ -1342,7 +1354,7 @@
           },
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "title": "낮과 밤의 기온 차가 12°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -1377,7 +1389,7 @@
       "lat": 35.8299,
       "lon": 128.5326,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 7:00부터 비 소식이 있어요",
@@ -1388,7 +1400,7 @@
         "max_temp": 5.4,
         "feels_like_max": 5.4,
         "max_uvi": 2.2,
-        "temp_diff": 11.1,
+        "temp_diff": 11.2,
         "alert_event": null,
         "preparations": [
           {
@@ -1434,23 +1446,23 @@
       "lat": 36.3554,
       "lon": 127.3838,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "JACKET",
-        "title": "낮과 밤의 기온 차가 11°C나 돼요",
+        "title": "낮과 밤의 기온 차가 12°C나 돼요",
         "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -4.8,
-        "current_feels_like": -4.8,
+        "current_temp": -5.3,
+        "current_feels_like": -5.3,
         "max_temp": 5.9,
         "feels_like_max": 5.9,
         "max_uvi": 2.0,
-        "temp_diff": 11.2,
+        "temp_diff": 11.7,
         "alert_event": null,
         "preparations": [
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "title": "낮과 밤의 기온 차가 12°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -1473,7 +1485,7 @@
           "date": "2027-01-01",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": null
+          "rain_start_time": "06:00"
         }
       ]
     },
@@ -1485,23 +1497,23 @@
       "lat": 36.3622,
       "lon": 127.3562,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "JACKET",
-        "title": "낮과 밤의 기온 차가 11°C나 돼요",
+        "title": "낮과 밤의 기온 차가 12°C나 돼요",
         "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -4.8,
-        "current_feels_like": -4.8,
+        "current_temp": -5.3,
+        "current_feels_like": -5.3,
         "max_temp": 5.8,
         "feels_like_max": 5.8,
         "max_uvi": 2.0,
-        "temp_diff": 11.1,
+        "temp_diff": 11.6,
         "alert_event": null,
         "preparations": [
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "title": "낮과 밤의 기온 차가 12°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -1524,7 +1536,7 @@
           "date": "2027-01-01",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": null
+          "rain_start_time": "06:00"
         }
       ]
     },
@@ -1536,18 +1548,18 @@
       "lat": 35.152,
       "lon": 126.8901,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "JACKET",
         "title": "낮과 밤의 기온 차가 10°C나 돼요",
         "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -3.1,
-        "current_feels_like": -5.2,
+        "current_temp": -2.5,
+        "current_feels_like": -4.4,
         "max_temp": 6.8,
         "feels_like_max": 6.8,
         "max_uvi": 2.5,
-        "temp_diff": 10.3,
+        "temp_diff": 10.5,
         "alert_event": null,
         "preparations": [
           {
@@ -1587,18 +1599,18 @@
       "lat": 35.1396,
       "lon": 126.7936,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "JACKET",
         "title": "낮과 밤의 기온 차가 10°C나 돼요",
         "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -3.0,
-        "current_feels_like": -3.0,
+        "current_temp": -2.7,
+        "current_feels_like": -2.7,
         "max_temp": 6.5,
         "feels_like_max": 6.5,
         "max_uvi": 2.5,
-        "temp_diff": 10.2,
+        "temp_diff": 10.4,
         "alert_event": null,
         "preparations": [
           {
@@ -1638,14 +1650,14 @@
       "lat": 35.5437,
       "lon": 129.33,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 8:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "20:00",
-        "current_temp": -1.8,
-        "current_feels_like": -4.1,
+        "current_temp": -1.3,
+        "current_feels_like": -3.1,
         "max_temp": 7.6,
         "feels_like_max": 7.4,
         "max_uvi": 2.2,
@@ -1690,18 +1702,18 @@
       "lat": 35.5387,
       "lon": 129.1444,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 8:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "20:00",
-        "current_temp": -3.2,
-        "current_feels_like": -5.1,
+        "current_temp": -2.7,
+        "current_feels_like": -2.7,
         "max_temp": 7.5,
         "feels_like_max": 7.5,
         "max_uvi": 2.2,
-        "temp_diff": 10.7,
+        "temp_diff": 10.5,
         "alert_event": null,
         "preparations": [
           {
@@ -1747,23 +1759,23 @@
       "lat": 36.48,
       "lon": 127.289,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "JACKET",
-        "title": "낮과 밤의 기온 차가 12°C나 돼요",
+        "title": "낮과 밤의 기온 차가 13°C나 돼요",
         "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -5.4,
-        "current_feels_like": -5.4,
+        "current_temp": -6.0,
+        "current_feels_like": -6.0,
         "max_temp": 6.2,
         "feels_like_max": 6.2,
         "max_uvi": 2.0,
-        "temp_diff": 12.0,
+        "temp_diff": 12.5,
         "alert_event": null,
         "preparations": [
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 12°C나 돼요",
+            "title": "낮과 밤의 기온 차가 13°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -1786,7 +1798,7 @@
           "date": "2027-01-01",
           "pop": 1,
           "has_rain": true,
-          "rain_start_time": null
+          "rain_start_time": "07:00"
         }
       ]
     },
@@ -1798,14 +1810,14 @@
       "lat": 37.8813,
       "lon": 127.7298,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "건조주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -4.6,
-        "current_feels_like": -4.6,
+        "current_temp": -4.8,
+        "current_feels_like": -4.8,
         "max_temp": 3.5,
         "feels_like_max": 3.5,
         "max_uvi": 1.9,
@@ -1869,18 +1881,18 @@
       "lat": 37.3422,
       "lon": 127.9202,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "건조주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
-        "current_temp": -4.9,
-        "current_feels_like": -4.9,
+        "current_temp": -5.0,
+        "current_feels_like": -5.0,
         "max_temp": 3.0,
         "feels_like_max": 3.0,
         "max_uvi": 2.0,
-        "temp_diff": 11.8,
+        "temp_diff": 11.9,
         "alert_event": "건조주의보",
         "alert_events": [
           "건조주의보"
@@ -1940,14 +1952,14 @@
       "lat": 37.7519,
       "lon": 128.8761,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "ALERT",
         "title": "건조주의보 발령 중",
         "message": "안전에 유의하시고 준비물을 꼭 점검하세요!",
         "rain_start_time": null,
         "current_temp": -3.3,
-        "current_feels_like": -8.4,
+        "current_feels_like": -8.1,
         "max_temp": 5.0,
         "feels_like_max": 5.0,
         "max_uvi": 2.0,
@@ -2006,23 +2018,23 @@
       "lat": 36.6424,
       "lon": 127.489,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "JACKET",
-        "title": "낮과 밤의 기온 차가 13°C나 돼요",
+        "title": "낮과 밤의 기온 차가 14°C나 돼요",
         "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
         "current_temp": -7.0,
-        "current_feels_like": -7.0,
+        "current_feels_like": -9.8,
         "max_temp": 6.4,
         "feels_like_max": 6.4,
         "max_uvi": 2,
-        "temp_diff": 13.4,
+        "temp_diff": 13.7,
         "alert_event": null,
         "preparations": [
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 13°C나 돼요",
+            "title": "낮과 밤의 기온 차가 14°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -2057,18 +2069,18 @@
       "lat": 36.9911,
       "lon": 127.926,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "JACKET",
         "title": "낮과 밤의 기온 차가 11°C나 돼요",
         "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -4.5,
-        "current_feels_like": -4.5,
+        "current_temp": -5.0,
+        "current_feels_like": -5.0,
         "max_temp": 5.1,
         "feels_like_max": 5.1,
         "max_uvi": 2.0,
-        "temp_diff": 11.0,
+        "temp_diff": 11.3,
         "alert_event": null,
         "preparations": [
           {
@@ -2108,23 +2120,23 @@
       "lat": 36.8151,
       "lon": 127.1139,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "JACKET",
-        "title": "낮과 밤의 기온 차가 10°C나 돼요",
+        "title": "낮과 밤의 기온 차가 12°C나 돼요",
         "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -3.2,
-        "current_feels_like": -5.5,
+        "current_temp": -6.5,
+        "current_feels_like": -9.7,
         "max_temp": 5.7,
         "feels_like_max": 5.7,
         "max_uvi": 2,
-        "temp_diff": 10.4,
+        "temp_diff": 12.2,
         "alert_event": null,
         "preparations": [
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 10°C나 돼요",
+            "title": "낮과 밤의 기온 차가 12°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -2159,20 +2171,26 @@
       "lat": 36.7898,
       "lon": 127.0018,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
-        "state_code": "NONE",
-        "title": "가볍게 빈손으로 나가도 좋아요",
-        "message": "날씨가 쾌적하여 기분 좋은 외출이 될 거예요.",
+        "state_code": "JACKET",
+        "title": "낮과 밤의 기온 차가 11°C나 돼요",
+        "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -3.1,
-        "current_feels_like": -5.3,
+        "current_temp": -5.7,
+        "current_feels_like": -8.9,
         "max_temp": 5.6,
         "feels_like_max": 5.6,
         "max_uvi": 2,
-        "temp_diff": 9.7,
+        "temp_diff": 11.3,
         "alert_event": null,
-        "preparations": [],
+        "preparations": [
+          {
+            "type": "JACKET",
+            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
+          }
+        ],
         "is_night": false
       },
       "forecast": [
@@ -2204,18 +2222,18 @@
       "lat": 36.7801,
       "lon": 126.4503,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "NONE",
         "title": "가볍게 빈손으로 나가도 좋아요",
         "message": "날씨가 쾌적하여 기분 좋은 외출이 될 거예요.",
         "rain_start_time": null,
-        "current_temp": -1.6,
-        "current_feels_like": -1.6,
+        "current_temp": -1.7,
+        "current_feels_like": -3.5,
         "max_temp": 4.2,
         "feels_like_max": 4.2,
         "max_uvi": 1.9,
-        "temp_diff": 6.5,
+        "temp_diff": 6.8,
         "alert_event": null,
         "preparations": [],
         "is_night": false
@@ -2249,14 +2267,14 @@
       "lat": 35.8242,
       "lon": 127.148,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 6:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "18:00",
-        "current_temp": -1.2,
-        "current_feels_like": -1.2,
+        "current_temp": -1.1,
+        "current_feels_like": -1.1,
         "max_temp": 6.8,
         "feels_like_max": 6.8,
         "max_uvi": 2.2,
@@ -2301,18 +2319,18 @@
       "lat": 35.9677,
       "lon": 126.7366,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 6:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "18:00",
-        "current_temp": -2.0,
-        "current_feels_like": -5.5,
+        "current_temp": -0.7,
+        "current_feels_like": -3.5,
         "max_temp": 5.4,
         "feels_like_max": 4.3,
         "max_uvi": 2.1,
-        "temp_diff": 7.4,
+        "temp_diff": 6.1,
         "alert_event": null,
         "preparations": [
           {
@@ -2353,7 +2371,7 @@
       "lat": 35.9483,
       "lon": 126.9578,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 6:00부터 비 소식이 있어요",
@@ -2405,14 +2423,14 @@
       "lat": 34.8118,
       "lon": 126.3922,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "JACKET",
         "title": "낮과 밤의 기온 차가 11°C나 돼요",
         "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
         "current_temp": -3.2,
-        "current_feels_like": -6.2,
+        "current_feels_like": -7.4,
         "max_temp": 7.4,
         "feels_like_max": 5.6,
         "max_uvi": 2.3,
@@ -2456,14 +2474,14 @@
       "lat": 34.7604,
       "lon": 127.6622,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "NONE",
         "title": "가볍게 빈손으로 나가도 좋아요",
         "message": "날씨가 쾌적하여 기분 좋은 외출이 될 거예요.",
         "rain_start_time": null,
-        "current_temp": 1.2,
-        "current_feels_like": -1.5,
+        "current_temp": 1.4,
+        "current_feels_like": -1.1,
         "max_temp": 5.7,
         "feels_like_max": 5.3,
         "max_uvi": 2.4,
@@ -2501,14 +2519,14 @@
       "lat": 34.9506,
       "lon": 127.4872,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "NONE",
         "title": "가볍게 빈손으로 나가도 좋아요",
         "message": "날씨가 쾌적하여 기분 좋은 외출이 될 거예요.",
         "rain_start_time": null,
-        "current_temp": -0.9,
-        "current_feels_like": -0.9,
+        "current_temp": -0.5,
+        "current_feels_like": -0.5,
         "max_temp": 6.2,
         "feels_like_max": 6.2,
         "max_uvi": 2.4,
@@ -2546,18 +2564,18 @@
       "lat": 36.019,
       "lon": 129.3435,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 9:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "21:00",
-        "current_temp": -2.1,
-        "current_feels_like": -5.8,
+        "current_temp": -1.9,
+        "current_feels_like": -5.4,
         "max_temp": 6.1,
         "feels_like_max": 4.0,
         "max_uvi": 2.2,
-        "temp_diff": 8.8,
+        "temp_diff": 8.9,
         "alert_event": null,
         "preparations": [
           {
@@ -2598,18 +2616,18 @@
       "lat": 36.1195,
       "lon": 128.3445,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 7:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "19:00",
-        "current_temp": -5.2,
-        "current_feels_like": -5.2,
+        "current_temp": -6.2,
+        "current_feels_like": -6.2,
         "max_temp": 4.5,
         "feels_like_max": 4.5,
         "max_uvi": 2.0,
-        "temp_diff": 9.7,
+        "temp_diff": 10.7,
         "alert_event": null,
         "preparations": [
           {
@@ -2617,6 +2635,11 @@
             "title": "오후 7:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
             "rain_start_time": "19:00"
+          },
+          {
+            "type": "JACKET",
+            "title": "낮과 밤의 기온 차가 11°C나 돼요",
+            "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
         "is_night": false
@@ -2650,18 +2673,18 @@
       "lat": 36.5684,
       "lon": 128.7294,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 9:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "21:00",
-        "current_temp": -4.8,
-        "current_feels_like": -4.8,
+        "current_temp": -4.9,
+        "current_feels_like": -4.9,
         "max_temp": 3.6,
         "feels_like_max": 2.5,
         "max_uvi": 2.1,
-        "temp_diff": 8.4,
+        "temp_diff": 8.6,
         "alert_event": null,
         "preparations": [
           {
@@ -2702,18 +2725,18 @@
       "lat": 35.2279,
       "lon": 128.6811,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 10:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "22:00",
-        "current_temp": -2.2,
+        "current_temp": -4.2,
         "current_feels_like": -4.2,
         "max_temp": 6,
         "feels_like_max": 6,
         "max_uvi": 2.3,
-        "temp_diff": 8.5,
+        "temp_diff": 10.2,
         "alert_event": null,
         "preparations": [
           {
@@ -2721,6 +2744,11 @@
             "title": "오후 10:00부터 비 소식이 있어요",
             "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
             "rain_start_time": "22:00"
+          },
+          {
+            "type": "JACKET",
+            "title": "낮과 밤의 기온 차가 10°C나 돼요",
+            "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
         "is_night": false
@@ -2754,23 +2782,23 @@
       "lat": 35.1802,
       "lon": 128.1076,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "JACKET",
-        "title": "낮과 밤의 기온 차가 12°C나 돼요",
+        "title": "낮과 밤의 기온 차가 11°C나 돼요",
         "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!",
         "rain_start_time": null,
-        "current_temp": -5.8,
-        "current_feels_like": -8.7,
+        "current_temp": -5.6,
+        "current_feels_like": -8.2,
         "max_temp": 5.8,
         "feels_like_max": 5.8,
         "max_uvi": 2.4,
-        "temp_diff": 11.6,
+        "temp_diff": 11.5,
         "alert_event": null,
         "preparations": [
           {
             "type": "JACKET",
-            "title": "낮과 밤의 기온 차가 12°C나 돼요",
+            "title": "낮과 밤의 기온 차가 11°C나 돼요",
             "message": "저녁에 쌀쌀할 수 있으니 가벼운 외투를 챙기세요!"
           }
         ],
@@ -2805,18 +2833,18 @@
       "lat": 33.4996,
       "lon": 126.5312,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 7:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "19:00",
-        "current_temp": 1.7,
-        "current_feels_like": -1.5,
+        "current_temp": 3.7,
+        "current_feels_like": 0.6,
         "max_temp": 10.4,
         "feels_like_max": 10.0,
         "max_uvi": 2.3,
-        "temp_diff": 8.7,
+        "temp_diff": 6.7,
         "alert_event": null,
         "preparations": [
           {
@@ -2857,18 +2885,18 @@
       "lat": 33.2541,
       "lon": 126.5601,
       "status": "ok",
-      "fetched_at": "2026-12-30T06:10:44+09:00",
+      "fetched_at": "2026-12-30T08:06:09+09:00",
       "recommendation": {
         "state_code": "UMBRELLA",
         "title": "오후 6:00부터 비 소식이 있어요",
         "message": "외출 시 우산을 꼭 챙겨서 나가세요!",
         "rain_start_time": "18:00",
-        "current_temp": 1.6,
-        "current_feels_like": 1.6,
+        "current_temp": 3.6,
+        "current_feels_like": 1.3,
         "max_temp": 11.1,
         "feels_like_max": 9.9,
         "max_uvi": 2.3,
-        "temp_diff": 9.4,
+        "temp_diff": 7.4,
         "alert_event": null,
         "preparations": [
           {
